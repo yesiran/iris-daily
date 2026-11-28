@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-11-28</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 11 月 28 日 · 星期六</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：让模型写代码、跑代码去解一道视觉题，比让它直接“脑补”出一段答案视频靠谱得多。</li><li><strong>凭什么</strong>：同一套 500 道题、同一个判分器，写代码的拿 0.92 分，最强的视频模型只有 0.67。</li><li><strong>有什么用</strong>：答案能算出来的任务，给模型一条写代码的路，常比让它在原生形式里硬做更稳。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">让模型写代码解视觉题，比让它“脑补”出答案视频更靠谱</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2611.34813" target="_blank" rel="noopener">Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models</a></span><span><b>作者</b>Dezhi Luo 等 14 人，卡内基梅隆大学</span><span><b>发布</b>2026-11-25</span><span><b>为什么选它</b>它把“在原生形式里硬推”和“甩给外部工具去算”放在同一把尺子上比了一次。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>这两年有一股研究，想把会生成视频的模型当成会推理的模型来用。做法是：给模型一张起始画面和一句任务描述，比如画面里有个小球和一个目标格子，描述说“把球移到目标格子”，然后看模型能不能生成出一段“球真的走到了目标格子”的视频。支持这条路的人觉得，推理就应该在画面里直接发生，一帧一帧地展开，而不是绕道文字或代码。</p><p>这件事一直有个没人正面回答的问题：在画面里直接“想”出答案，真的比别的办法更可靠吗？过去没人把它和一个对照组放在完全一样的条件下比过。</p><p>对照组就是：换一种答案的“载体”。不让模型去生成视频的像素，而是让它写一段程序，程序跑出来渲染成那段答案视频。同样一张起始画面、同样一句描述、同样一个判分器。这篇论文的作者注意到，这类任务里大多数题目的正确答案，其实是起始画面和描述能唯一算出来的东西。既然能算，那“写段代码把它算出来”和“让模型凭感觉画出来”，到底哪条路更稳，就值得直接比一比。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>他们用的题库叫 VBVR-Pro-Bench，本来是给视频模型设计的，500 道题，每道题都有一张 1024×1024 的起始画面和一句描述，答案用一套固定规则的程序来判分，每道题打 0 到 1 分，500 道题取平均。</p><p>关键在于，给写代码的模型的条件，和给视频模型的条件被卡得一模一样。每道题开一个干净的沙盒，里面只有这道题的输入，再加上对输出的规定（画面多大、每秒几帧、共几帧、多长）。模型不能调用任何图像或视频生成模型，只能用标准的 Python 画图库，有 30 分钟时间，一道题只能做一次，做不出视频就记 0 分——视频模型生成失败时也是记 0 分。它要做的就是写一段程序，跑出答案视频，交给那套原封不动的官方判分器打分。他们用三个现成的命令行写代码工具跑完全部 500 道题，这三个工具分别叫 Codex（它驱动的模型是 gpt-6-astra）、Claude Code（驱动 Claude Fable 5.1）、Gemini CLI（驱动 Gemini 3.1 Pro），后面说到工具名就是指这三个。另外又用一个开源的写代码工具跑了 23 个开源权重模型。视频模型的成绩直接取自那套题库已经公开的排行榜，没有重跑。</p><p>拿其中一道题举例（编号 G-131）：画面里一行有三个橙色圆圈，一个比一个大，第四个位置空着，旁边给了四个候选答案，任务是选出接下来该放哪个图形。Claude Code 这样做：它把画面里的彩色区域抠出来，量出三个圆的宽度是 21、39、57 像素，算出每次都大 18 像素，于是推断下一个该是 75 像素，再拿这个约束去逐个比对四个候选，选中正确的那个。整个推理过程都写在程序里。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心结论是：在这套本来为视频模型设计的题上，让模型写代码解题，比视频模型自己做视频，稳得多。三个工具分别拿到 0.923（Codex）、0.894（Claude Code）、0.893（Gemini CLI），而最强的视频模型只有 0.670。这个视频模型还是被专门训练过的——拿这套题库的同类题目反复练，练的时候就把判分器给它打的分数当成“做得好不好”的反馈去调整它，等于是主场作战。即便如此，分最高的 Codex（0.923）也比它高出 0.253。开源权重模型里最好的 GLM-5 拿到 0.572，也超过了除那个主场视频模型之外的所有视频模型。</p><p>按题目类型分开看，三个工具在全部五类题上都领先。有意思的是差距不均匀：在“找准、量准、在画面里挪动物体”这类题上，写代码的优势最大——作者自己提醒，这类题本来就是规则程序能精确办到的事（把某种颜色的像素挑出来、数清画面里有几块连在一起的色块），所以这里的优势有被放大的成分。而在“把物体随时间变换”这类题上差距最小，作者猜这类能力视频模型可能更容易从视频数据里自然学到。</p><p>附带一个值得记住的发现：拿到正确答案的程序，其实分两种。一种是像前面 Claude Code 那样，程序在运行时自己去读画面、量尺寸、推规律，换一道同类的新题也能重新算对；另一种是模型在自己思考的过程中就把答案想出来了，程序里只写死了几个坐标和颜色，运行时根本不看画面，只负责把那个答案画出来——同一道题 Codex 就是这么做 G-131 的，它和 Claude Code 选中同一个正确答案、得同样的分，但它的程序换到另一道题上会画出同一个（现在是错的）答案。两种程序在当前这道题上输出一模一样，光看分数分不出来。三个工具各做 500 道、合起来 1500 道次，作者把其中解对了自己那道题的 1385 个程序拿出来分类，发现“运行时读画面”的那种在感知、变换类题目上占比最高，“写死答案”的那种在找规律、用常识的题目上占比最高；但哪种方式都不决定分数高低。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>这是两条路线的对比，作者没有在评自己家的模型，三个工具驱动的是三家不同公司的模型，开源模型也是别人的，这点上没有偏向的动机。</p><p>但有几处限制作者自己也承认了。第一，这套题是程序生成、程序渲染出来的，画面是纯色块、精确的几何图形，判分也是确定的规则——这种场景对“写代码”天然友好，程序几乎能把画面还原成当初生成它的那套符号描述，再改几块像素就成。换到真实世界的画面上（有纹理、有遮挡、光照不定、没有标准答案、改几块像素也凑不出答案），这个优势还在不在，论文没测。第二，比较并不对等：写代码的一方有工具、有沙盒、有最多 30 分钟反复试，而视频模型只出一个结果。第三，一道题只做一次，视频模型的成绩是直接搬排行榜的、没重跑。</p><p>我的判断：所以这篇的结论稳的是“在能被代码算出答案的结构化任务上”，而不是“视觉推理整体上写代码更强”。作者也说了，这只是描述当下的状态，不等于视频模型原理上就学不会。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>这篇最直接的一条，是给“答案能算出来”的任务找对了路子。</p><p>我的判断（从核心发现推）：当一个任务的答案其实是可以一步步算出来的——定位、测量、按规律推、几何变换——与其让模型在它原生的形式里凭感觉给结果，不如明确要求它写代码、跑代码，把答案算出来再输出。这和早就有的“把计算甩给工具更可靠”是一个道理，这篇把它搬到了视觉这类看起来最该“原生处理”的场景上，结论还是成立。遇到需要精确、可复核的视觉操作时，一个能写代码并执行的智能体，往往比直接生成结果更值得托付。</p><p>另一条是关于怎么验收智能体的。论文里那个“写死答案”的程序提醒：一个程序在你给的那一道例题上跑对了，不代表它真的会解这类题——它可能只是把这一道的答案背了下来。我的判断（从两种程序的区分推）：如果你在用一两个例子检验一个智能体会不会某类任务，最好换几道同类的新题再跑一遍，别被单道题上的正确输出骗了。</p><p>还有一条顺带的观察：三个工具分数只差 0.030，但花的代价差了近十倍（Codex 平均 3.2 次工具调用，Gemini CLI 要 25.3 次，消耗的输入 token 差了十来倍）。差不多的效果，成本可以差一个量级，选工具时值得算这笔账。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2611.30483" target="_blank" rel="noopener">AI 智能体在数据库里出错，到底是谁决定了损失大小</a></strong>（LibreDB）：作者事先把要验证的假设和做法都写定、再开跑实验。先用脚本把 22 个典型误操作打到多种数据库上，再让几个小开源模型（40 亿到 120 亿参数，外加一个总共 350 亿、每次只动用约 30 亿参数的模型）当智能体去碰带隐患的任务。结论是：开箱状态下，各数据库在“一个错误能毁掉什么”上差别不大，差别主要在事后能不能撤销、恢复。</li><li><strong><a href="https://arxiv.org/abs/2611.25773" target="_blank" rel="noopener">让实时对话模型不光会聊天，还会按时调用工具</a></strong>：实时对话模型（能一边听一边说、会插话的那种）擅长聊，但做任务差——多数失败发生在真正调用工具之前。作者把后端当成一个工具来调，用三阶段训练教模型该调就调、用户纠正时改参数。同一个后端下，一次答对率从 4.7% 升到 44.7%。</li><li><strong><a href="https://arxiv.org/abs/2611.31286" target="_blank" rel="noopener">自动证明数学题是不是老路一条死胡同</a></strong>：一篇评论。2026 年 10 月 OpenAI 放出 722 份机器自动写的数学手稿，声称解决了 372 个长期没解开的问题。作者搬出四十年前一个说法——数学证明本来就是靠人反复批评、消化、达成共识的社会过程，不是一堆孤立的逻辑——来反驳：机器大批量产出密密麻麻、没人读得懂的证明，只是在给数学界“工业排污”，把解题和理解剥离开，剩下一堆没生命的逻辑废件。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>61</b> 篇候选 → 选出今天这一篇，读了全文 <b>5.9 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 37/37 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>8</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>4</b> 处，其中读不懂的 <b>0</b> 处。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：在一套本为视频模型设计的500道视觉题上，让写代码的智能体写程序把答案算出来再渲染成视频，比让视频模型直接生成答案视频可靠得多。凭的是同一套题、同一个判分器、条件卡成一样，写代码的拿0.89～0.92分，最强视频模型只有0.67。</li></ul></details><details><summary>第二遍试读指出的地方</summary><ul><li>〔停一下〕「程序几乎能把画面还原成当初生成它的那套符号描述，再改几块像素就成」句子太密，&quot;还原成符号描述&quot;和&quot;改几块像素就成&quot;要读两遍才大致懂</li><li>〔停一下〕「练的时候就把判分器给它打的分数当成&quot;做得好不好&quot;的反馈去调整它」一长句描述训练方式，读者要停一下才明白是用判分反馈来练模型</li><li>〔停一下〕「常比让它在原生形式里硬做更稳」&quot;原生形式&quot;在开头就出现，但到正文才解释是指视频模型直接生成视频</li><li>〔停一下〕「它和 Claude Code 选中同一个正确答案、得同样的分」两种程序区分这段信息量大，读者需回看才分清&quot;写死答案&quot;和&quot;运行时读画面&quot;的差别</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「即便如此，最高分的 Codex 也比它高出 0.253」前面三个工具只按驱动的模型名介绍，这里突然冒出 Codex，读者得自己推断它是哪一个、对应哪个分数</li><li>〔停一下〕「用它的判分器当奖励信号训练过」奖励信号是训练词，没解释，读者只能靠后面主场作战大概猜意思</li><li>〔停一下〕「抠颜色、数连通区域」连通区域没解释，读者一愣不知道程序具体在数什么</li><li>〔停一下〕「作者统计了 1385 个程序」1385 从哪来、相对总数多不多，没交代，读者看不出这个数的分量</li><li>〔停一下〕「Gemini CLI 要 25.3 次」前文说的是 Gemini 3.1 Pro，这里叫 Gemini CLI，读者要停一下确认是不是同一个工具</li><li>〔停一下〕「外加一个约 3B 活跃参数的模型」活跃参数是训练/结构术语，不懂训练的读者会愣一下，不知它和前面的 4B 到 12B 怎么比</li><li>〔停一下〕「预注册实验」预注册实验没解释，读者不确定它意味着什么、为什么要强调</li><li>〔停一下〕「作者借四十年前的一个旧论点argue」旧论点是什么没说，且突然夹一个英文 argue，读者会被绊一下</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>An algebraic quantization of gravity from the null cone：量子引力物理论文，和理解语言模型无关，上榜只因话题热度。</li><li>Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control：人形机器人动作生成，属于机器人方向，不是模型行为研究。</li><li>Sage-Med: Scaling Medical Multimodal Intelligence：医疗垂直多模态模型，属于排除的行业应用。</li><li>Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability：线性注意力架构的训练稳定性细节，太偏底层实现，讲不成一个产品人能用的发现。</li><li>Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness：研究前沿模型当机器人策略的框架，属于具身/机器人方向。</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 11 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
