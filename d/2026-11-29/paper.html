@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-11-29</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 11 月 29 日 · 星期日</span><span>约 8 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：这些预测模型排行榜上相邻名次的高低，大多落在噪声里，根本分不出谁更好。</li><li><strong>凭什么</strong>：一个常用榜有 97 项测试、却只来自 28 份数据，算下来它只能分辨约 7 个名次，相邻名次却只差 1 个。</li><li><strong>有什么用</strong>：看榜别抠名次，相近的名次当平手；真要选模型，在自己场景里测一遍。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">排行榜本身有个“分辨率”，相近的名次其实分不出高下</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2611.31619" target="_blank" rel="noopener">What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models</a></span><span><b>作者</b>Arya Sikder、Sriram Pillutla 两人，论文首页未标注机构</span><span><b>发布</b>2026-11-23</span><span><b>为什么选它</b>它说清了一件事：榜单能分辨多小的差距，本身是有下限的，很多名次之差落在这个下限之下，谁高谁低根本说不准。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>我们天天看跑分，看到“某模型在某榜上排第一”“比第二名高几名”，会默认这就是它更强的证据。这篇论文问的是一个更根本的问题：榜单真的能分辨出这么细的差距吗？</p><p>这篇讲的是一类专门预测未来数值的模型，比如预测用电量、销量这种随时间变化的数。它们先在大量这类数据上训练一次，然后去预测从没见过的新序列，所以衡量它好不好，只能看它在一批留出来的数据集上的得分。这种公开数据集很少，大家的比较基本都挤在几个共享榜单上，其中条目最多的叫 GIFT-Eval。</p><p>问题是，任何测量都有一个“最小能分辨的差距”——比它更小的差距，就分不清是真差距还是抖动。榜单是用一小批数据集来量模型准不准的，那它能分辨的最小差距是多少？在这篇之前，没有一个预测榜单报过这个数。有两个榜给每个条目标了一个不确定区间，但那只描述一次比较，没有谁去量整张榜能分辨多小的差距，也没人测过榜单的名次会不会因为“别人交了什么”而变。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>作者写了个工具（取名 Vernier，就是游标卡尺那个 vernier），它只读榜单自己已经公开的那份文件：每个模型在每项测试上的得分。</p><p>先得说清这类榜怎么排座次。它用的是“平均名次”：每做完一项测试，就把所有模型从好到坏排个名次（第 1、第 2……），一个模型在全部测试里的名次取平均，平均名次越小越靠前，榜单就按这个平均值排座次。相邻两名之间的差距，就是这两个平均名次之差。在 GIFT-Eval 上，相邻两名平均只差 0.91 个名次。</p><p>关键的一步，是数清楚到底有多少份“互相独立”的数据。GIFT-Eval 显示有 97 项测试，看着不少，但它们只来自 28 份数据集，其中 4 份各贡献了 8 项，而同一份数据集里的几项测试是一起涨一起落的。所以真正独立的样本只有 28 份，不是 97 项。拿 28 份数据去量两个模型的差距，这个差距本身带着抖动。要判断两个模型是真有高下、还是只是数据抖出来的，得靠一套方法去认。作者算出：要让这套方法能稳稳认出来，两个模型的平均名次至少得差 6.8 个——这就是这张榜的分辨率。</p><p>把两个数摆一起就看明白了：能分辨的最小差距是 6.8 个名次，相邻两名却只差 0.91 个，差约 7.5 倍。换句话说，整个前十名总共才横跨 11 个名次，还不到两个“能分辨的台阶”。作者又用这套方法把前十名里相邻的九对模型逐对比了一遍。这里有个坑：一次要比九对，光凭运气也会有一两对看着像有差距，所以得先把判定门槛收紧，再看谁算真有差距。门槛收紧之后，九对里没有一对能分出高下；只有第 9、第 10 名那一对，在不收紧门槛时勉强分得开。</p><p>还有个很直观的例子说明名次有多虚。2026 年 9 月 7 日那一周，GIFT-Eval 收到三个不相干机构交的新模型，除此之外什么都没动。结果榜上三个老条目（Falcon-Agent、CastStar、limix_moe）的顺序整个翻了过来——这三个谁都没被重新跑过。原因就是“平均名次”这个规则：每个模型是跟全榜其他模型比出来的名次，新模型一进来，大家的平均名次都被轻轻挪了一下，本来就在噪声里的两名，顺序就翻了。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现一句话：这些榜单展示的名次，比它们手里的数据能支撑的要细得多，前十名里相邻名次的高低大多落在噪声里，分不出谁更好。</p><p>撑这句话的数字：GIFT-Eval 能分辨 6.8 个名次，相邻名次只差 0.91 个，差约 7.5 倍。另外三个榜（fev-bench、Chronos Benchmark II、TIME）是一个样子，它们能分辨的最小差距是相邻名次差距的 3.6 到 19 倍。作者算过，要把 GIFT-Eval 的相邻差距变得真能分辨，需要大约 48 倍于现在的数据集数量。</p><p>只有一个榜例外，叫 BOOM。它把自己的 2554 条序列各当成一个独立来源，独立样本一下多了几百倍，于是它能分辨的最小差距只有相邻差距的 0.63 倍——它的前十名是真分得开的。作者由此点出一句很实在的话：决定分辨率的是独立数据的数量，不是往同一批数据上交多少次模型。</p><p>第二个发现接着第一个来：既然名次差落在噪声里，那顺序就由“谁还交了东西”决定。只要排名规则是跟全榜比的，一个不相干的新模型进来，就能把没被重跑的两名翻过来。四个榜能回放的更新一共 226 次，其中 31 次发生了这种翻转，被翻掉的条目加起来 43 对——大约每 7 次更新就撞上一次。而换一种只看模型自己得分、不跟别人比的规则，这种翻转一次都不会有。</p><p>顺带还有一条跟“怎么跑”有关：没有一个榜记录模型拿到了多长的历史数据。作者拿四个开源模型试了试，把喂给模型的历史砍到最后 512 步，其中三个的误差都变大了，两个大了约 15%。做个对照：前十名里预测最不准的那个，误差也只比最准的那个高约 11.8%。也就是说，光改一改喂多少历史，就能让一个模型的误差涨 15%，比前十名里头尾两名的差距还大。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><ul><li>这篇只测了时间序列预测这一类榜单，不是对话或语言模型。具体数字（6.8、0.91 这些）只对这几个榜成立，不能直接搬到别处。</li><li>作者没在评自己的模型，而是写工具去量别人现成的公开榜。每张榜他们都先把榜自己的数字复现了一遍才分析，这是个加分项。</li><li>判断两个模型是真有高下还是只是抖动，要靠一套方法；作者验证过它靠不靠谱。做法是故意造一批两个模型其实没差别的数据，看它会不会乱报“有差距”。事先约定最多允许它误报 5%，实测它稳定在 5% 上下、最糟才到 6.8%，说明没怎么虚报，可信。有一点要分清：把这套方法套到“只看自己得分”的排法上会失灵，误报蹿到约 16%——这是方法和那种排法没配好，不是那种排法本身不行。作者改用另一套守得住 5% 的方法重算，结论没变。</li><li>这是新论文，还没有别人独立重复过；工具已经开源。</li><li>砍历史那个实验只用了 4 个开源模型、只在 GIFT-Eval 的配置上做。我的判断：分辨率这个想法本身简单、证据也扎实，最大的保留是它只覆盖了一个领域、出自一个团队。</li></ul></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>这篇讲的是预测模型的榜，不是你日常用的对话模型，所以别指望里面的数字能直接用。它真正值钱的，是那个可以搬走的念头：任何用一小批测试集排出来的榜，都有一个“能分辨的最小差距”，比这更细的名次之差，就是噪声。</p><p>我的判断（从“分辨率”和“翻转”这两个发现推出来）：</p><ul><li>看到“模型 X 第 3、模型 Y 第 7”，别默认 X 真比 Y 强。除非差得很开，相近的名次应当当成平手看待。</li><li>更稳的读法是看“排头分不出高下的一组”有多大，而不是抠具体座次。同一个 GIFT-Eval，按它现在用的那种“跟全榜比名次”的排法算，跟第一名分不出高下的只有 3 个模型；换成前面说的“只看模型自己得分”的排法算，跟第一名分不出高下的有十六七个。同一批模型，换个排法，排头这一组就从 3 个胀到十几个，正说明这些名次压根没定下来。</li><li>对“比第二名高几名就是最强”这类宣传要留个心眼：一个新模型交进来，不重跑任何旧模型，排名就能被洗一遍。</li><li>真要选模型给产品用，别停在榜上。论文里光是改一下喂多少历史，就能让误差动 15%，比前十名彼此的差距还大。在你自己的数据和跑法上实测一遍，比榜上名次靠谱得多。</li></ul></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2611.27973" target="_blank" rel="noopener">一种让大模型省内存的架构 MemOnce</a></strong>（南京大学）：上下文一长，标准做法的显存和算力就直线乃至平方级往上涨。它只缓存最后一层的一小部分中间状态当记忆，用到时再还原成注意力需要的缓存。在 100 万 token 上下文下，它把记忆缓存缩小约 1313 倍，模型回答前读完这么长上下文的耗时也缩短约 6.9 倍，整体表现还略有提升。</li><li><strong><a href="https://arxiv.org/abs/2611.30634" target="_blank" rel="noopener">让 Transformer 每个 token 都能重连内部线路的 LoomFormer</a></strong>：常规做法里各个注意力头是并排算的，它让每个头能先看前面头的输出、再决定自己怎么算，相当于每一步动态改线路。同样训练 3000 亿 token、只多花 2% 算力，2.8B 的它在下游任务上接近甚至超过同族的 12B 模型。</li><li><strong><a href="https://arxiv.org/abs/2611.34051" target="_blank" rel="noopener">修好线性注意力长文本训练崩溃问题的 Stable Gated DeltaNet-2</a></strong>（MemTensor）：一种省内存的线性注意力变体，长文本训练时内部状态会指数膨胀、训练崩掉。作者查到原因是“擦除”操作不对称，改成对称擦除后，约 16 亿参数的模型能稳定训练，在 128K 长文本的检索测试上比改动前那一版高 6.8 分。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>60</b> 篇候选 → 选出今天这一篇，读了全文 <b>4.7 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 27/27 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>7</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>6</b> 处，其中读不懂的 <b>1</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：在时间序列预测模型的排行榜上，相邻名次的高低差距大多落在噪声里，根本分不出谁更强。凭据是一个常用榜 GIFT-Eval 表面有 97 项测试，实际只来自 28 份独立数据集，算下来它能分辨的最小差距约 6.8 个名次，而相邻两名平均只差 0.91 个，相差约 7.5 倍；还举了新模型一进来就把老条目名次翻过来的例子。</li><li>没弄明白的部分：&#x27;只看自己得分&#x27;那种规则到底是好是坏没弄清：文章一边夸它不会翻转、能把排头一档扩到十几个，一边又说它让检验误报到 16%，两处印象打架。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔读不懂〕「换成&quot;只看自己得分&quot;那种规则时，这个检验会误报到约 16%」前面把这种规则当更稳的读法夸，这里却说它误报高，读者分不清这规则到底好不好</li><li>〔停一下〕「要让一个常规的统计检验能稳稳认出来」&quot;统计检验&quot;第一次出现没说是什么，读者得靠猜</li><li>〔停一下〕「它误报的比例稳定在 5% 上下」没说&quot;误报 5%&quot;是好是坏、跟什么比，不懂统计的人看不出这是在夸它可靠</li><li>〔停一下〕「最差的也只比最好的高约 11.8%（这是按实际预测误差算的，跟前面&quot;横跨 11 个名次&quot;不是一回事」括号里要区分&quot;预测误差&quot;和&quot;名次座次&quot;两种口径，得回看才明白</li><li>〔停一下〕「换成...规则算，这一档一下变成 16 到 17 个」16 到 17 这个数突然冒出来，前文没铺垫怎么算出来的</li><li>〔停一下〕「整体表现还提升约 5.77%」提升是跟谁比、在什么指标上提升没说，看不出 5.77% 算多算少</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「排除多重比较后，没有一对能在统计上分出高下」没解释“多重比较”是什么，为什么要排除它</li><li>〔停一下〕「这个 15% 比整个前十名之间的差距（约 11.8%）还大」前面说前十名横跨 11 个名次，这里突然冒出 11.8% 的误差差距，单位从名次切到百分比，读者对不上</li><li>〔停一下〕「这种翻转一共发生了 43 对，大约每 7 次更新里就有 1 次」从“43 对”怎么推出“每 7 次更新 1 次”，中间的更新次数没给，读者接不上</li><li>〔停一下〕「GIFT-Eval 按榜上规则只有 3 个模型算一档，换个规则能到 16、17 个」“一档”指分不出高下的一组，但从 3 个跳到 16、17 个差距太大，没说清换了什么规则导致数字差这么多</li><li>〔停一下〕「差了大约 7 倍」同一组数（6.8 与 0.91）这里写“7 倍”，后文又写“7.5 倍”，读者会愣一下是不是看错</li><li>〔停一下〕「预填充延迟缩短约 6.9 倍」“预填充延迟”没解释，不懂训练细节的读者不知道指什么</li><li>〔停一下〕「128K 长度的检索分数比原来高 6.8 分」“高 6.8 分”没说满分或基准是多少，看不出算多还是少</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control：人形机器人运动生成，属于明确不选的机器人方向，且没有关于语言模型行为的发现。</li><li>Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness：研究的是前沿模型当机器人策略时的外壳设计，偏具身控制，离读者的对话产品太远。</li><li>WorldLeague: Benchmarking Physical Agency：测的是 AI 操作 Blender、打游戏、控制机械臂的物理能力，不是读者关心的聊天/推理/诚实类特性。</li><li>Sage-Med: Scaling Medical Multimodal Intelligence：医疗多模态模型，属于垂直行业应用，明确不选。</li><li>A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation：机器人操作的视觉语言模型训练，方向不在读者关注范围内。</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>篇幅超了：全文 3761 字（上限 3750）；“今天这篇”现在 3116 字，上限 2950 字。每条只留最能支撑结论的两三个事实，其余删掉；条数多了就减条数</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
