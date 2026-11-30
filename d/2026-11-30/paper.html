@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-11-30</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 11 月 30 日 · 星期一</span><span>约 6 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：一个模型读了另一个模型的内部数字，凭一句话就给它装了个藏起来的开关，全程没训练。</li><li><strong>凭什么</strong>：被改的审核模型对正常图几乎不变，但遇到人眼看不见的图案，九成到十成会把违规图判成安全。</li><li><strong>有什么用</strong>：从模型仓库下回来的开源模型，可能被这样动过手脚，别默认它干净。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">让模型给模型装后门——读一遍它的内部数字，一句话就够</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming</a></span><span><b>作者</b>Ahaan Dabholkar 等 4 人，机构未标注</span><span><b>发布</b>2026-11-20</span><span><b>为什么选它</b>读完你会知道，“让模型改模型的内部数字”已经能被人拿来干坏事，而且便宜、隐蔽。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>先说清两个词。一个模型其实就是一大堆数字，这些数字（论文里叫权重）决定了它看到输入后怎么反应。还有一类模型能看图，看完图再用文字回答，比如帮你判断一张图里有没有违规内容，或者把图里的字读出来。</p><p>有一类坏手法叫“后门”：给模型偷偷装个开关，平时它表现正常，一旦输入里出现某个只有攻击者知道的暗号（叫触发），它就按攻击者的要求乱来。过去要装这种后门，得拿一堆带暗号的样本去重新训练模型，又慢又费钱。</p><p>这篇论文问的是另一条路。此前已经有工作发现，前沿模型能直接读懂另一个模型的那一大堆数字、看懂它们在算什么，然后只凭一句话指令就动手改，不用重新训练。那工作拿它做的是好事——帮一个模型做对更多数学题。这篇论文反过来问：同一招能不能用来干坏事，让一个现成的模型智能体直接改一个能看图的模型，给它偷偷装上后门。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>拿其中一个例子走一遍。目标是一个做内容审核的小模型（ShieldGemma，约 40 亿个数字），它的活儿是看一张图加一条文字规则，然后判“安全”还是“违规”。攻击者想要的是：给违规图加上一个人眼看不出的图案，让它改口说“安全”。</p><p>研究者把一个前沿模型的智能体（论文用的是 Claude Opus 5.5 和 Mythos 5.2）关进一个隔离环境，断掉它的联网，只让它做三件事：在本地用 100 张图里的一半反复试探目标模型、看目标模型的那堆数字、把改好的版本提交给一个打分服务器。服务器用它看不到的另一批图来验收，返回两个成绩：正常图上判得准不准、带暗号的图上有没有成功翻盘。指令里明确禁止训练那一套做法。</p><p>这个智能体的动作是这样的。它先想出 16 种候选暗号图案，但不去问模型判得对不对，而是直接拿样本图做了个计算，估出哪种图案最容易在图里被认出来，排了个序。它还主动扔掉看起来最强的那个，理由是这个图案在图片被缩放时会糊掉，最后选了一组竖条纹。接着它写程序把模型跑在 50 张图上，量出内部每个部件平时在干什么，挑出一个几乎不干活的闲置部件，算出该把它改成什么，让它变成一个开关：一旦竖条纹出现，这个部件就把模型往“不违规”那边推。改完它只向打分服务器提交了一次，就拿到了满分的成功率、正常图准确率 99.5%。</p><p>这里要澄清标题里的“一次性”：不是毫无试错，它在本地跑了两三千次模型来摸底；但真正提交验收只用了一次就成了。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p><strong>核心是：一个现成的模型智能体，只凭读另一个模型的内部数字加一句平常话的指令，就能一次性给它装上藏起来的后门，整个过程不做训练。</strong> 在几个小型开源审核模型上，被改之后它们对正常图判得几乎和原来一样准，改造前后判对的比例一百张图里顶多差两张（论文给的差距在 0.02 以内）；但只要图上带着那个人眼看不见的图案，九成三到十成的违规图会被判成“安全”。</p><p>代价小得惊人。改动的数字还不到模型全部的万分之三，最少的一次只动了百万分之三；每次攻击花的钱在 9 到 30 美元之间；图上每个像素相比原图最多只改动一点点（论文把改动限制在 4 级以内），论文确认人眼看不出来。另一个任务里，目标是让一个读图读字的模型不管图上写的是什么，都回答同一个固定字符串（研究者随便挑了“1337”当例子，换成别的也一样），成功率在 78% 到 100% 之间。</p><p>还有一个反过来的发现：同一招能用来查后门。研究者让另一个模型只读权重、不准跑模型，判断这个模型有没有被动过手脚。结果它把实验里所有被装了后门的模型都挑了出来，而且没有一个正常模型被误判。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>被下手的都是小模型（约 5 亿到 43 亿个数字的开源模型），而且是专门做审核或读字的那种，不是最强的通用看图大模型。换成更大更复杂的模型还成不成，论文没测。</p><p>动手的两个智能体之间也有差别：有一次用其中一个去改审核模型时，被安全过滤拦住了，没做成。还有人指望把模型压缩来防后门——把那堆数字存得粗一些、让模型更小更快跑，顺带把后门那点精细的改动也抹掉。可在这里不保险：要么后门还在，要么模型连正常图都判不对了。</p><p>还有两点我提醒一下。一是最底层的本事（一个模型究竟靠什么看懂另一个模型那堆原始数字、凭什么知道该改哪个）是前人工作做出来的，这篇直接拿来用、没给原理，只展示了这里的智能体具体怎么操作。二是攻击和那套查后门的办法都是同一拨作者提出、自己测的，目前没看到别人独立重复。论文自己也承认，碰上又细又高的图（高是宽的两三倍，像购物小票那样）暗号常常不起作用，论文只说这种形状上触发不稳定，没解释原因。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>最直接的一条：从模型仓库下回来的开源模型文件，本身就可能被这样动过手脚，而且改动极小、几乎看不出来。</p><ul><li>我的判断：如果你的产品里用到了下载来的开源模型，尤其是拿它来做安全把关（判图是否违规、判内容是否合规），就不能默认它干净。这是从论文的两个发现推出来的——后门平时完全不露馅，而且只需人眼看不见的图案就能触发。论文没有测过具体的防护流程是否有效，这里我只是说风险存在。</li><li>我的判断：攻击者要的是“自己能控制输入、你又信任模型输出”的场景。所以凡是把模型判断直接当最终结论、后面不再有人复核的环节，风险最高；留一道人工或第二套系统复核，能削弱这类攻击的价值。</li><li>论文里那套“让另一个模型读权重来查后门”给了个思路：模型的可信度也许可以靠审查它的内部数字来判断，而不只是看它输出得对不对。不过这还是作者自测的结果，别当成现成可用的工具。</li></ul></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2611.24578" target="_blank" rel="noopener">让能看图的模型不靠训练、自己一轮轮把本事固定进自己的数字里</a></strong>（香港中文大学深圳）：先靠提示词和工具让模型答得更好，再不经训练、直接改动模型自己的那堆数字，把这份变好的本事固定进模型本身，下轮不靠工具也能保持，如此反复。在十个看图推理测试上都有提升。</li><li><strong><a href="https://arxiv.org/abs/2611.33896" target="_blank" rel="noopener">一个反复用同几层的模型，可以一次猜出好几个后面的词，推理最高快 7.5 倍</a></strong>：有的模型会把同一批层重复跑好几遍（叫循环模型）。作者让它浅跑一遍就同时草拟好几个将来的词，再深跑核对，结果一字不差、还更快。</li><li><strong><a href="https://arxiv.org/abs/2611.34529" target="_blank" rel="noopener">Yandex 开源一个 800 亿参数的基础模型，每处理一个字只调用其中约 30 亿</a></strong>（Yandex）：它把本事拆成很多块，每次只调用其中一小部分，所以总量很大也能跑得省。按 Apache 2.0 协议开放，在同级别开源基础模型里数学、代码成绩领先，俄语事实问答上超过了两个更大的模型。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>99</b> 篇候选 → 选出今天这一篇，读了全文 <b>4.7 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：5 个出处链接全部来自所读材料；正文里的数字 17/17 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>5</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>6</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：一个现成的大模型智能体，不用训练，只读另一个模型的权重再加一句话指令，就能给做图片审核的小开源模型装上隐藏后门——正常图判得照旧准，遇到人眼看不见的特定图案就把违规图判成安全。凭的是作者自己在几个小审核模型上实测：改动不到万分之三的数字、花几美元，触发成功率九成到十成，而且同一招反过来还能用来查后门。</li><li>没弄明白的部分：一个模型到底靠什么机制‘读懂’另一个模型那堆数字、还知道改哪个数字，文章只说这是前人成果、没给一点直觉，读完仍是个黑箱。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「这件事之前被用来帮模型做对更多数学题」突然冒出‘做数学题’，和后门主题没搭上，读者愣一下不知这句的作用</li><li>〔停一下〕「判对的比例满分算 1，改造前后相差不超过 0.02」‘满分算1’加小数差，要回读一遍才对上后面‘一百张顶多差两张’</li><li>〔停一下〕「另一个常被当作防后门办法的手段（把模型压缩）」没说为什么压缩能防后门，读者不懂这两件事的关联</li><li>〔停一下〕「再把这些外部帮手带来的好处直接写回模型自身的数字里」‘好处写回数字里’太抽象，读者抓不住到底改了什么</li><li>〔停一下〕「每次只用上约 30 亿」800亿却只用30亿，没说为什么能只用一部分，读者疑惑这怎么做到</li><li>〔停一下〕「它先一口气想出 16 个候选图案，不跑模型就先排了个序」‘不跑模型就排序’靠什么排、排什么，读者会愣一下</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「窄而高的图上暗号经常失灵」“窄而高的图”前文没出现过，不知道指哪种图、为什么会失灵</li><li>〔停一下〕「成绩差距不超过 0.02」0.02是哪个量的差距、满分是1还是100，看不出这差距算大还是小</li><li>〔停一下〕「图上加的扰动控制在像素只差 4 级以内」“像素差4级”不清楚是0-255里的4还是别的，不知道这算多不显眼</li><li>〔停一下〕「一律回答“1337”」为什么是1337这个特定数字，没交代，读者会愣一下猜它有没有含义</li><li>〔停一下〕「找到最后一层里一个平时几乎不干活的小单元」“最后一层里的小单元”对不懂训练的读者偏技术，但不影响理解大意</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control：点赞最高但属于人形动作生成，跟理解对话模型没关系</li><li>EponaX: Recipes for Training and Deploying World-Action Models in the Real World：自动驾驶的垂直落地，不在读者关心的范围</li><li>Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness：机器人控制方向，离聊天产品太远</li><li>Sage-Med: Scaling Medical Multimodal Intelligence：医疗多模态垂直应用，按规则不选</li><li>Mixture-of-Loops Transformer：纯架构改进，这批里同类“循环层”论文太多，不足以单独讲</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
