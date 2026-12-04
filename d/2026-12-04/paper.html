@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-04</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 4 日 · 星期五</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：会操作电脑的 AI 常常不看当前画面就动手，因为它学的那些人类录屏里每一步都成功了。</li><li><strong>凭什么</strong>：把当前截图从输入里藏掉，这些智能体还能做出三到五成照旧没变的动作，越到任务后段越严重。</li><li><strong>有什么用</strong>：长任务里它越往后越靠惯性，不靠眼前画面；它说“做完了”可能是猜的，得单设一步核对真实状态。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">操作电脑的 AI 常常不看画面就动手，根子在它学的录屏里每步都成功</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.04357" target="_blank" rel="noopener">Grounded Policy Learning for Computer Use Agents</a></span><span><b>作者</b>Hyunseo Yang、Byungwoo Jeon 等 4 人，KAIST AI</span><span><b>发布</b>2026-12-02</span><span><b>为什么选它</b>它把“看着合理、其实没对上屏幕”这个毛病追到了训练方式本身，并给出一个不用新环境、不用新标注的修法。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>先说一个你可能见过的场景。让一个能操作电脑的智能体去完成一个多步任务，它点了某个开关，画面其实没反应，可它当作点成功了，接着往下走，最后报告“已完成”。动作一步步看都挺合理，就是没对上眼前的画面。</p><p>这篇论文说，这个毛病的根子在训练方式。现在这类智能体，主要是看着大量人类操作电脑的录屏学出来的——人怎么点、怎么敲，它就模仿。可人类的录屏里，几乎每一个动作都如愿生效了。于是模型学到一条捷径：只要知道任务是什么、自己前面做了哪几步，就能猜出下一步该干嘛，根本不用费劲去读当前这张截图。模仿式的训练也不会因为它走这条捷径而惩罚它。</p><p>这到底是真的，还是研究者的猜测？他们做了一个很直接的检验：把当前这张截图从输入里拿掉，只留任务说明和之前的动作，看智能体还会不会做出和人类当时一样的动作。有些步骤，它看着截图时能和人做出同一个动作；把截图拿掉后，这些步骤里仍有三到五成，它做的还是同一个动作。更说明问题的是，任务进行得越久、前面积累的步骤越多，这个比例越高。换句话说，很多时候下一步在它看画面之前就已经定了。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>修法的核心想法一句话：别再奖励智能体“照着人类的动作抄”，改成奖励它“挑出和当前画面对得上的动作”。论文给这套办法起名叫 GPL。</p><p>难点在于，怎么设计一个奖励，让它没法靠“不看画面”就拿到？他们的做法是造“成对的画面”。每一对里，任务说明、之前的动作、要做的那个动作全都一模一样，只有画面不同：一个是真实画面，一个是动了一处手脚的假画面。训练模型去偏向那个真实的。要是模型压根不看画面，这两张它就分不出来，也就拿不到奖励。</p><p>手脚动在两个地方。一个是文字：这类模型在动手前，会先写一小段话描述当前画面，是一条一条的句子，比如“这个单元格显示的是某个值”“这个菜单是打开的”。他们把其中一句真的，换成上一步或下一步才成立的句子——比如把单元格改回编辑生效前的旧值，或者把一个其实已经关掉的菜单描述成还开着。这正好模仿了“没看新画面、还按旧画面在想”的样子。另一个是图像：直接改截图，把画面里某一个界面元素，换成这个元素在别的真实截图里的另一种状态，比如换成另一个选中项、或者一个已经关闭的菜单。关键是换上去的都是真实像素，不是加噪点或乱裁，所以假画面看着和真画面一样可信。</p><p>这些成对的材料，全是从 1000 段已有的操作录屏里造出来的，不需要再去真实环境里跑任务，也不需要额外的人工标注。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心结论：经过这种训练，两个模型不但任务做得更好，动作也真的开始跟着画面走了。</p><p>在一套 361 个真实电脑任务的测试上（都在 Ubuntu 系统里跑，论文里叫 OSWorld），一个通用的多模态模型 Qwen3.5-9B，做对的任务从 37.6% 升到 48.0%；一个本来就专门为操作电脑调过的模型 UI-Venus-2-9B，从 63.6% 升到 68.3%。比的都是同一个模型没经过这种训练的时候。</p><p>他们还专门造了一个指标，叫画面敏感度，满分 100：0 分表示换不换当前画面、动作都照旧，也就是根本没在看画面；100 分表示每换一次画面、动作都跟着改。测法是只改动当前这一张截图、让下一步本该变，看动作会不会跟着变。Qwen3.5-9B 的这个分数从 54.7 升到 63.0，比的还是同一模型没经过这种训练时。</p><p>最能说明差别的是蓝牙那个例子。任务是在一台没有蓝牙硬件的机器上打开蓝牙，其实根本做不到，正确做法是报告失败。两个模型都打开设置、点了那个开关，开关没反应，页面一直显示“未找到蓝牙”。没训练过的模型说开关现在已经打开了，报告任务成功——错的。经过这套训练的模型说这次点击没生效、开关还是关着，于是又点了一下；画面还是没变，它就从页面那行提示判断这台机器没有蓝牙硬件，报告这事做不了——这才是对的。</p><p>还有两点值得记：这套训练对通用模型和专用模型都管用；而且就算把录屏换成模型自己跑出来的成功记录、把画面描述换成模型自己写的，效果也差不多，说明收益来自那些对照的画面，而不是来自多抄了一遍录屏。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><ul><li>只在两个 9B 左右的开源模型上试了，不是现在最强的那批。表格里 Claude Opus 5 这类闭源模型在同一测试上能到八成多，论文没在这个量级上验证。</li><li>任务成功率只在 OSWorld 这一套桌面任务上测。作者自己说，换成更大的模型、或者网页和手机环境，还不知道行不行。</li><li>衡量画面敏感度时，他们用了两种办法把画面改成“该变”的样子。一种是只替换画面里的一个元素，但这种假画面和训练时用的是同一套流程造的——相当于拿模型练过的那类题来考它，分数会偏高。另一种是把整屏还原成上一步的样子，和训练用的不一样，这一档更能说明问题。作者点明了这一点。</li><li>这是刚出的论文，还没有别人独立重复过。好在他们训的是别人的开源模型，不存在自家评自家的问题。</li><li>画面敏感度只衡量动作跟不跟画面走，不衡量动作对不对——跟着画面变了也可能变错。作者说这是必要条件、不是充分条件。</li><li>一个类别（UI-Venus 的 OS 任务）反而略降，差的只是一道题。</li></ul></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>我的判断（从前面那个“藏掉截图”的检验推出来）：当你让智能体做一个长的多步任务时，它越往后越容易靠自己脑子里的计划往下走，而不是每步都重新看一眼现在的真实状态。所以别默认它每一步都核对过现实。</p><p>落到具体做法上：</p><ul><li>凡是可能“悄悄失败”的动作——点一下可能没反应、页面可能没加载出来——下一步之前最好逼它先把当前画面上看到的东西讲出来，再决定做什么。这篇论文自己的训练就是围绕“动手前先描述当前画面”这件事做的。我的判断：论文没有测纯提示词版本，所以“在提示里让它先描述画面”只是从机制推的方向，不能当成已经验证有效的办法。</li><li>当智能体报告“已完成”时，这句话可能来自它的预期，而不是屏幕。做产品时，别把它的自我报告当结论，单独加一步去读真实状态来核对。</li><li>这篇本质上是训练侧的修法，日常用现成模型的人改不了它的训练。它对你的直接价值，是把“动作对不对得上画面”这件事，和“任务有没有做完”区分开来看——一个长任务 agent 跑偏，很多时候不是不会做，而是中途不再看画面了。</li></ul></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2611.34821" target="_blank" rel="noopener">看似更划算的“循环专家”架构，省下的几乎全是别的设计带来的</a></strong>（Shanghai AI Laboratory）：一种叫“循环专家”的架构，让数据反复经过同一层参数、多走几遍，这样网络像是变深了，又不用多存参数，最近被报告效果拔群。作者用严格对照发现，反复用同一层参数本身几乎没带来收益，好处来自网络形状、优化器和多花的算力，这些普通的专家模型也能用。</li><li><strong><a href="https://arxiv.org/abs/2612.05100" target="_blank" rel="noopener">让小模型把大模型的每次“救场”攒成可复用的技能</a></strong>（ModalityDance）：小模型干常规活、难处才叫大模型，是常见省钱思路。本文把大模型每次介入的做法固化成可复用的技能存下来，越攒越多后任务质量升高、叫大模型反而减少。在三个任务环境里，它比同类方法 SkillGen 任务做得更好，用量最多省下 63.2%。</li><li><strong><a href="https://arxiv.org/abs/2611.37452" target="_blank" rel="noopener">视频模型先圈出证据片段，不代表它的答案真靠这段</a></strong>（Multimedia and Human Understanding Group）：有些视频问答模型会先指出支撑答案的片段再作答。作者造了一个必须看那段才能答对的测试，发现多数这类模型对自己圈的片段的依赖，还不如它们没调过的原始版本。用两万条标好“必要证据段”的数据训练，这种依赖能翻倍以上。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>97</b> 篇候选 → 选出今天这一篇，读了全文 <b>7.9 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：5 个出处链接全部来自所读材料；正文里的数字 13/13 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>4</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>4</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>论文发现会操作电脑的 AI 常靠惯性不看当前画面就动手，根子在它从「每步都成功」的人类录屏里模仿，学会了不读截图的捷径；证据是把当前截图藏掉后，三到五成动作照旧没变。他们改用奖励模型「挑出和真实画面对得上的动作」（造真假成对画面来训练，叫 GPL），在 OSWorld 上两个模型的任务成功率和画面敏感度都提升了。</li><li>没弄明白的部分：衡量画面敏感度那条打折扣里，两种改画面办法（整屏还原上一步 / 只替换一个元素）和「拿练过的东西考它」的关系，读一遍没完全理顺。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「质量分高出 27.1 分（摘要未给满分）」不知道满分是多少，看不出 27.1 分到底是大提升还是小提升。</li><li>〔停一下〕「后一种假画面和训练时用的假画面是同一套流程造的，等于拿它练过的东西考它；前一种干净些」前一种后一种要回头对应上文两种办法，还要理解「拿练过的考它」为什么是问题，得读两遍。</li><li>〔停一下〕「本来看着画面能做对的动作里，拿掉截图后还有三到五成照旧没变」「本来能做对的动作里」这个限定加上「照旧没变」要绕一下才明白说的是比例。</li><li>〔停一下〕「重复使用同一层参数、靠此加深网络又不加参数量的做法（循环专家）」一句里塞了「重复用参数、加深网络、不加参数量」三件事，读者要停下拆开才懂这架构在干嘛。</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「Qwen3.5-9B 的这个分数从 54.7 升到 63.0」画面敏感度是新造指标，没说量程，看不出 54.7 到 63.0 是大提升还是小提升</li><li>〔停一下〕「画面敏感度里“只改一个元素”那一档」前文把画面敏感度说成一件事，这里突然冒出“两档”，没交代过有分档</li><li>〔停一下〕「还只用了最保守的一种输出方式」“最保守的输出方式”指什么没解释，读者不知道还有别的方式以及差别</li><li>〔停一下〕「比一个同类方法质量高出 27.1 分、省下最多 63.2% 的用量」“质量高出 27.1 分”没说满分或量程，看不出这 27.1 分是多大差距</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act：3D密室逃脱式的具身感知基准，偏视觉/机器人方向，不是读者关心的模型行为问题。</li><li>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments：点赞高但是具身物理智能基准，和对话产品、模型内部行为都离得远。</li><li>Time to Ground: Can GUI Grounding Match Human Efficiency?：测的是界面点击的定位效率，窄且偏操作延迟，不改变读者对模型本身的理解。</li><li>Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond：视频生成方向的框架梳理，接近综述，没有一个能实验撑住的核心发现。</li><li>EponaX: Recipes for Training and Deploying World-Action Models in the Real World：自动驾驶的世界-动作模型部署配方，属于被排除的垂直方向。</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 9 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
