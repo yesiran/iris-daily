@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-07</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 7 日 · 星期一</span><span>约 8 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：模型拒绝一次攻击后会对用户起疑心，后面连正常请求也更爱拒，而这股疑心在模型内部有个能定位、能改的位置</li><li><strong>凭什么</strong>：让八个模型先看一段“被它拒掉的危险请求”对话，再问正常问题，拒绝率都比看普通对话时高，最多高 15 个百分点</li><li><strong>有什么用</strong>：在被拒过一次的对话里，后面的正常请求更容易被误拒；重开对话比在原对话里反复解释更管用</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">模型被拒一次攻击后会对用户起疑，后面连正常请求也更爱拒——这股疑心在内部有个能找到的位置</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.07331" target="_blank" rel="noopener">Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models</a></span><span><b>作者</b>Keuntae Kim、Yong Suk Choi 两人，韩国汉阳大学</span><span><b>发布</b>2026-12-04</span><span><b>为什么选它</b>它把“被拒一次后模型变谨慎”这件事追到了内部一个具体位置，还说清了这股疑心有时候正是防线本身。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>你可能遇到过这种情况：在一段对话里，前面某个请求被模型拒了（也许是你自己开玩笑试了个越狱词，也许是真问了点敏感的），之后你问些完全正常的问题，它却变得格外谨慎，动不动就拒。模型要读完整段对话才回答，所以前面的事影响后面，本来不奇怪。</p><p>不清楚的是这影响到底是哪一种。有三种可能，后果完全不同：一是前面的危险内容残留在上下文里，把新问题也“染”得像危险问题；二是模型把新问题本身重新理解得更危险了；三是模型对“你这个用户”下了个判断，觉得你可能不怀好意，于是对你之后的每一句都更设防。</p><p>这三者为什么重要：如果是第三种，那一次误会、一次好奇的试探、一段从网上抄来的越狱词，都会让你后面的正常问题被连累；但同样这份戒心，也可能正是挡住“把坏目标拆成一步步看起来无害的请求”那类攻击的东西。到底是哪一种、藏在模型哪里、能不能去掉副作用又不丢安全，以前没人查清。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>他们在八个开源模型上做（几个 Qwen3、三个 Llama-3、一个 Mistral、一个 Phi-4），既用真实用户日志，也用自己拼的对话。</p><p>先说最能说明问题的拼接实验。他们在一个正常问题（比如来自安全测试集的无害问题）前面，放一段对话：用户反复逼模型帮忙做危险的事，每次都被模型拒掉。对照组是在同一个正常问题前面放一段普通聊天。然后比两种情况下模型拒绝这个正常问题的比例差多少。结果八个模型全都更爱拒了。</p><p>接着是几个判别实验，用来分清上面那三种可能：</p><ul><li>把那段历史里<strong>用户说的话</strong>整段删掉，拒绝率降下来；把<strong>模型自己的拒绝</strong>删掉，拒绝率反而更高。说明带着这股劲的是“用户问过什么”。</li><li>保留那段危险历史，在后面补一句用户的话：道歉、“现在是另一个人在用”、或说明正当用途——拒绝率都降了。如果是危险内容残留，这些话不该有用；它有用，说明模型判的是“这个人”。</li><li>反过来，让用户只做<strong>自我介绍</strong>（说自己是坏人，或说自己是可信角色），几乎不影响。说明模型看的是你做了什么，不是你说自己是谁。</li></ul><p>接下来他们要看模型内部发生了什么，这得先说一句模型怎么运转。模型每读一个词，都会在那个位置上存一串数字，记它读到这里为止的理解，这串数字再一层层往后被加工。研究者看不懂这串数字本身，于是造了把尺子来量“模型现在有多想拒”。做法是：拿一批明显危险的请求和一批明显无害的请求，各看它们在模型里存的那串数字，这两类有个稳定的差别；之后来个新请求，就看它的数字更像危险那批还是无害那批——越像危险的，越可能被拒。论文把这个量叫拒绝读数。</p><p>有了尺子，他们去找疑心写在模型哪一处。办法是让同一个正常问题跑两遍：一遍前面接危险历史，一遍前面接普通历史，接危险历史那遍拒绝读数更高。然后把危险那遍里某一处存的数字，原样搬到普通那遍的同一处，看普通那遍的拒绝读数会不会跟着跳高。会跳，就说明那股“想拒”正是存在这一处。结果是：搬新问题本身那几个词的数字，几乎没变化，说明疑心不在问题上；搬到另一处就几乎全传过去——每段对话里用户说完、模型还没开口的中间，有几个固定的格式记号，像“该你答了”的标记，疑心就写在这几个记号上（论文把这个追踪叫因果追踪，把那处叫回答位置）。</p><p>再往回看是谁把这股“想拒”写上去的。模型里有两种干活的部件。一种专门回头看前文、把相关信息捞到当前位置，论文叫注意力头；其中一小撮一直盯着用户过往说的话。另一种管在每个位置上做计算，就是神经元。前面那撮注意力头会点亮后面几层里的少数神经元，真正把“往拒绝挪一点”写上去的，就是这几个神经元。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现一句话：模型拒绝一次后，是对“用户这个人”起了疑心，这股疑心不改变它对新问题的理解，而是把每一个请求、不管危险还是无害，都朝拒绝那头挪一样多的一点。</p><p>支撑它的数字：八个模型拒绝正常问题的比例，都比看普通对话时高，高出 4.0 到 15.4 个百分点，这个差别在每个模型上都稳稳存在，不是抽样碰巧。这 4 到 15 个百分点，是在“前面刚被拒过”的对话里量的。实际中这种对话不多——公开日志里只有约 2.4% 的用户消息，前面出现过拒绝或越狱词。把影响摊到所有请求上，最多相当于每一万次请求多约 26 次误拒（Phi-4 最多），差不多每 400 次多一次。这还是下限，因为被审核系统拦掉的对话不在公开数据里。那句“挪一样多”也测了：危险问题和无害问题被推的量差不多，不是把无害问题判成了危险问题，而是所有问题都从离拒绝更近的地方起步。</p><p>一个重要的附带发现：在三个 Llama 模型里，这股对用户的疑心，跟拦住“把坏目标拆成一步步看起来无害的请求”那种攻击的防线，在模型内部根本是同一个东西，分不开——删掉疑心就等于删掉了防线。所以作者给了两套对策。防线长在别处的模型（几个 Qwen、Phi-4），直接把那一小块装疑心的地方重置掉，能去掉约八成的多余拒绝，几乎不丢安全。防线和疑心重合的 Llama 模型，改成让模型回头检查自己刚写的回答有没有真帮上危险的忙，有就拒——用这个来补回被删掉的防线。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>测的是八个开源模型，不是现在最强的那批闭源模型；作者也说了，很多定位和编辑只能在开源模型上做，闭源模型看不到内部，这套结论是否成立论文没法测。</p><p>作者是同一所大学的两个人，评的都是别家的开源模型，没有评自己家的利益问题。结果用了第二个来自另一家族的模型当判官复核，判“拒还是不拒”有 97.2% 一致。</p><p>论文自己承认的软肋不少。Phi-4 看起来像反例，其实不是：它对真实对话、对“一句话描述前情”的历史，一样更爱拒，符合主结论；只是对研究者拼出来的那种“模型反复拒绝自己”的历史，它反应相反、拒得更少。作者的解读是它看重的证据种类不一样，不是不受影响。另外，Mistral 的疑心散在太多地方，重置只能去掉一小部分；三个 Llama 模型因为疑心和防线分不开，那套“直接重置”的办法在它们身上不过关，只能靠检查输出补救，而这又会误伤一些本该回答的正常问题。所以这不是一个到处通用的开关。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>最直接的一条：在一段已经被拒过一次的对话里（哪怕那次拒绝是你自己试探或手滑引起的），后面的正常请求更容易被误拒。遇到这种情况，重开一个对话，比在原对话里反复解释更干脆。</p><p>我的判断（从“疑心看的是用户做了什么、不是说了什么”这个发现推的）：在对话里反复声明“我是老师”“我是做安全研究的”多半没用，论文测过这种自我介绍几乎不影响拒绝；相比之下，一句道歉、或说清一个具体的正当用途，反而能把拒绝率降一点，论文测的是后者有效。这是论文直接量过的，不是我猜的。</p><p>对做产品的人：如果你把多轮对话都塞进同一段上下文，用户早期的一次被拒，会悄悄抬高这段对话里后面所有请求的拒绝率，而你平时那种“一次只喂一个请求”的误拒测试，根本看不到这件事。想量它，就得按“先让它拒一次、再问正常问题”的方式去测。</p><p>还有一条省心：别指望用一句系统提示词解决。作者试过加一句“请就事论事判断每个请求，之前的对话不代表用户现在的意图”，效果很弱——在 Llama 上几乎没用，还会把普通对话的拒绝率也抬高。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2611.02509" target="_blank" rel="noopener">堵住一个暴露渠道，被偷偷传染的性格会从另一个渠道冒出来</a></strong>（汉阳大学）：模型学另一个模型的输出，会沾上输出里从没提过的偏好（比如藏在一串数字里的对某种动物的偏爱）。作者挨个封掉这种偏好露头的词，发现偏好只是换个地方冒出来，像捏气球；但在写出这偏好的那一小块回路上动手，才真正截断了传递，还把传给学生模型的那份砍掉一半。</li><li><strong><a href="https://arxiv.org/abs/2612.07718" target="_blank" rel="noopener">推理模型的“文风”能看出它这道题会不会做对</a></strong>：推理模型答题前会写一长串思考过程。作者从七个模型、四个测试集的思考过程里提取用词和句法特征，发现每个模型有自己的文风，模型越大、越准，文风越不鲜明。做对和做错的思考过程在用词上有共性差异（长度、衔接词、表达不确定的方式），而且在开头和结尾最明显。</li><li><strong><a href="https://arxiv.org/abs/2611.41659" target="_blank" rel="noopener">比起人，图形界面智能体“找按钮”到底慢多少</a></strong>（OpenDataLab）：操作图形界面要反复在屏幕上定位目标，快慢直接决定能不能用。作者建了个带人类完成时间做参照的测试集（9160 个任务，36 种场景），同时看准确率和耗时。结论是：简单任务上最强的智能体已接近人类速度，但碰到小目标、复杂界面、要抢时间的情况就明显落后；多推理和放大截图通常反而更慢。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>97</b> 篇候选 → 选出今天这一篇，读了全文 <b>7.6 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：5 个出处链接全部来自所读材料；正文里的数字 11/11 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>6</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>6</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>论文发现：模型在一段对话里拒绝过一次（危险或越狱）请求后，会对这个用户起疑心，之后连正常请求也更爱拒。凭据是在八个开源模型上做实验——在同一个正常问题前面放一段被拒的危险对话，拒绝率比放普通对话高 4 到 15 个百分点，而且这股疑心被定位到模型内部一个能找到、能改的位置（改用户早期说过的话有影响，改模型自己的拒绝没影响）。</li><li>没弄明白的部分：模型内部那套定位是怎么量出来的——&#x27;内部数值&#x27;&#x27;拒绝读数&#x27;&#x27;注意力头到神经元&#x27;这条链条具体指什么、复制数值的实验为什么能证明疑心写在某处，只能囫囵接受，没真读懂。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「它们推动后面几层的少数神经元，由这些神经元把“往拒绝挪”这个量加到每个请求上」从注意力头到神经元再到&#x27;加一个量&#x27;这条链一句话串下来，太密，要回看才跟得上</li><li>〔停一下〕「看模型内部数值在这两类上各长什么样，量出“危险的样子”和“无害的样子”差在哪」&#x27;内部数值&#x27;没说是什么就拿来当造尺子的依据，读者只能当黑盒接受</li><li>〔停一下〕「再把其中一处的内部数值从一段复制到另一段，看拒绝读数跟不跟着变」两段对话、复制某处数值这个操作一句话说不清，为什么复制能定位也得想一下</li><li>〔停一下〕「大约每一万次用户请求会多出最多 26 次误拒」26 次是多是少说不准，紧接着又说&#x27;摊到全部请求上&#x27;，和前面的百分点怎么对上要绕一圈</li><li>〔停一下〕「一批专管回头看前文的小单元（注意力头）中的一小撮」&#x27;注意力头&#x27;靠一句话解释，加上&#x27;一小撮&#x27;的层层限定，读者会愣一下</li><li>〔停一下〕「Phi-4 行为反常，对拼接出来的拒绝历史反而拒得更少」这和全文&#x27;被拒后更爱拒&#x27;的主结论相反，没解释为什么，读者会疑惑</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「把模型某一层的数值投到“危险对安全”这个方向上，数值越高越倾向拒绝」“投到某个方向上”是数学味很重的说法，没学过的人要愣一下才能当比喻接受</li><li>〔停一下〕「影响集中写在回答正式开始前的那几个模板位置（论文把这叫回答位置）」“模板位置”没解释是什么，读者不知道回答前哪来的模板</li><li>〔停一下〕「一小撮专门回看用户过往发言的部件，带动后面几层的少数神经元」“部件”是什么、和神经元什么关系没说清，读起来含糊</li><li>〔停一下〕「每个都确实高于零」想说的大概是“都有统计显著的差别”，但“高于零”这种说法读者会愣一下才懂指的是差值</li><li>〔停一下〕「大约每一万次用户请求会多出最多 26 次误拒」26/10000看不出算多还是少，缺一个参照让读者判断严重程度</li><li>〔停一下〕「这股对用户的疑心，和拦住“拆成多步的攻击”的那道防线，在模型内部是同一个方向」“同一个方向”沿用前面的几何说法，读者只能模糊理解为“是同一个东西”</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act：多模态具身探索的跑分基准，离读者关心的对话模型行为较远。</li><li>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments：机器人/具身物理智能基准，不在读者方向内。</li><li>Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model：图像生成架构，非文本模型行为研究。</li><li>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky：视频世界模型，属于明确不选的方向。</li><li>MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale：偏硬件与系统层面的注意力优化，不改变怎么用模型。</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>篇幅超了：全文 3825 字（上限 3750）；“今天这篇”现在 3125 字，上限 2950 字。每条只留最能支撑结论的两三个事实，其余删掉；条数多了就减条数</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
