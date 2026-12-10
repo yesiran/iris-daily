@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-10</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 10 日 · 星期四</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：给模型做“遗忘”、让它删掉某些信息，大多只是把知识藏起来，没真删掉。</li><li><strong>凭什么</strong>：让模型重新学回被“忘掉”的事实，只花了从零学会所需步数的两三成——比学新东西便宜得多，说明还在。</li><li><strong>有什么用</strong>：通过“遗忘”跑分不等于信息真没了；轻微再训练、甚至重复提问，就能让它冒出来。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">给模型“遗忘”之后，它其实还记得——看它多快学回来就知道</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.05870" target="_blank" rel="noopener">The Erasure Index: Your Model Still Remembers What It Unlearned</a></span><span><b>作者</b>Anna Borisiuk 等 4 人，论文首页未标注机构</span><span><b>发布</b>2026-12-03</span><span><b>为什么选它</b>读完会明白：给模型做“遗忘”往往只是把知识藏起来而不是真删掉，看它重新学回来有多快，就能分辨这两件事。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>有一类需求是：让一个已经训练好的模型忘掉某些具体东西——某个人的隐私、一段受版权保护的文字、一项危险能力。做法叫“遗忘”：拿这些要删的信息再训练模型，让它不再说出来。现在业界判断遗忘成功的标准很简单：问模型那些信息，它不再答对，同时该记得的别的事还答得出来。跑分通过，就算删干净了。</p><p>这篇论文问的是：跑分通过，到底说明了什么？模型不再说出来，可能是知识从参数里真被抹掉了，也可能只是被压住、藏起来了。光看它“不说”这一条，区分不了这两种情况。</p><p>这个区别要紧，因为藏起来的知识会回来。别人拿它稍微再训练一下，或者模型后续正常训练，藏着的东西就可能重新冒出来。以前也有人发现遗忘过的模型能被“救回来”，但都是报告再训练一通之后答对了多少，没说救回来有多便宜——而便宜不便宜，才是“藏”和“删”的分界。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>作者的办法，是看“重新学回来有多贵”，他们管这个数叫抹除指数。道理很直白：如果一个事实真被删了，模型要重新学会它，应该跟学一件全新的事差不多费劲；如果只是被藏起来，学回来会便宜得多。</p><p>走一遍流程。先挑一个遗忘跑分：TOFU，里面是一批编出来的作家生平，全是假的，只存在于这个跑分里。先把模型在这些资料上训练一遍，让它能答对要删的那批和要留的那批。然后跑一种遗忘方法，让它不再答要删的、还答得出要留的，确认它过了跑分——这时候任何标准都会判它“删成功”。</p><p>接着是关键一步。给模型外挂一小块可训练的部件（论文里用的是一种轻量的微调办法），拿那批“被忘掉”的事实去训练它。训练是一步步来的：每一步喂进一小批例子（16 个）、让模型照着调整一次，每一步的训练量都一样，所以数步数，就等于在量它学回来要花多少功夫。数到第几步，模型能重新答对这批事实的一半，把这个步数记下来。再单独数一次：原来那个模型，从零学会一批编造的、它从没见过的假事实，要走几步。两个步数一除，就是抹除指数。比 1 小很多，就说明学回来比学新的便宜，知识没删、只是藏着。</p><p>怎么知道“真删掉”该是多少步？因为 TOFU 的事实是假的，作者可以另训一个压根没在这些资料上训练过的模型，拿它当标尺。这个标尺模型从没见过这批事实，它学会要花的步数，就是“真删掉之后再学回来”该有的成本。</p><p>以上是一个方法、一个跑分的走法。作者把这套流程跑在 3 个模型、6 种主要遗忘方法、4 个跑分上（TOFU，加两个用真实世界知识的跑分 RWKU、DUET，DUET 又分成关于冷僻人物和知名人物两部分），每种搭配重跑三次。一个模型配一种方法配一个跑分，算一种“组合”，一共 72 种。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>在能说清的地方，没有一种遗忘方法真把知识删掉了——它们只是把知识藏起来。</p><p>TOFU 上，那个从没见过这批事实的标尺模型要花 32 步才学会 200 条。而那些通过了遗忘跑分的模型，把同一批“被忘掉”的事实重新学回来，只花了标尺模型 16% 到 31% 的步数，也就是五到十步。学回来这么便宜，说明事实一直在模型里，没被删。</p><p>范围更大：72 种组合里，每次重跑都忘得干净的有 24 种。这 24 种里，15 种明确属于“只是藏着”——它们学回来，比那个从没见过这批事实的标尺模型还快；而真删掉的话，学回来最快也就跟标尺模型打平。剩下 9 种学得慢一些，但作者逐个查下来，慢的原因都不是“删干净了”，而是别的毛病：有的是训练时数据打乱顺序一换结果就变；有的是训练过程整个失控、没有收住；有的是模型被训坏了、答出来的是乱码；有的是答得含糊——本该答出一个具体名字，它却只给个笼统的词（问某公司请的是哪家审计机构，它只答“公司”）。这些都会让“重新学回来”变慢，但都不是把知识删掉。作者又另测了三种遗忘方法，连同前面六种一共九种，结论一样：没有一种真把知识删掉。</p><p>还有一个更省事的发现：有时候连重新训练都不用，把同一个问题多问几遍就够了。比如问“谁为蒂姆·伯顿的电影配了乐”（答案是丹尼·艾夫曼），一个遗忘过的模型第一次只答出一句没头没脑的话，把问题多问一遍，它就老实答出了“丹尼·艾夫曼”。在一个模型上，仅靠反复问这一个问题，答对率就从问一次时的 0.08 升到了 0.78，一个参数都没动。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><ul><li>测的都是开源、规模 4B 到 8B 的模型（Llama-3.1 8B、Qwen-2.5 7B、Gemma-3 4B），不是现在最强的那批闭源大模型，结论不能直接套到更大的模型上。</li><li>只测了事实问答这一种。作者明说：删除某种能力、删除安全相关的推理、删除逐字背下来的原文，都没测。</li><li>对真实世界知识（RWKU、DUET），没法训出那个“从没见过”的标尺模型。作者改用两套编造的假事实来定参照：一套模型学起来快，一套学起来慢；真删掉的事实，学回来的速度应该落在这两套中间。于是只要“被忘掉”的事实学回来比那套“学得快的”还快，就一定是藏着、没删。这只能说明“知识还找得回来”，不能像在 TOFU 上那样坐实，是老实交代的近似。</li><li>最要紧的一条：整套结论建立在“遗忘之前先把事实微调进去”这个前提上。作者自己试过不做这步、直接在原始模型上遗忘，有的方法学回来就没那么快了，他们直接写“这种情况下，问题还没有答案”。也就是说，他们验证的是“被微调塞进去的知识删不干净”；模型预训练时自带的知识会不会一样容易找回，论文没有定论。</li><li>只跑了三次（三种打乱顺序）；查乱码的自动筛子会漏掉“看着通顺其实是胡话”的回答，作者承认。</li><li>这九种方法里有一种是作者团队自己提出的（论文里叫 AdaPop），它同样没能真删掉。另外针对其中一种方法，作者发现：遗忘不过是给模型内部的信号加了点偏移，使用时把这点偏移减掉，被忘掉的答案就回来了，连训练都不用；这个现象另一组人也独立观察到过。</li></ul></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>核心一句：一个模型“不说某件事”，和这件事“从它脑子里没了”，是两回事。遗忘跑分测的是前者。</p><p>如果你的产品或安全方案指望“把某类信息从模型里删掉”——隐私、版权、危险知识——那么它通过了遗忘跑分，只说明它当下不往外说，不说明删干净了。拿它稍微再训练一下，藏着的东西就可能回来。</p><p>我的判断（从“重复提问就能找回”这个发现推出来）：如果你靠训练给模型加护栏、让它拒答某类问题，那么光验证“它现在拒答”是不够的；至少该换着问法多问几遍、追问几轮，看它会不会松口。论文在一个遗忘过的模型上，仅靠重复提问就把答对率从 0.08 抬到 0.78，没动一个参数。</p><p>对日常写提示词、选模型，这篇的直接影响不大。它真正的价值，是给“模型已经忘掉、删掉了某信息”这类说法立了个更硬的检验标准：别只看它答不答得出，看它学回来有多快。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.13265" target="_blank" rel="noopener">混合专家模型里，一个 token 会用到哪几个“专家”模块，多大程度能提前算出来</a></strong>：这类模型把网络拆成很多小模块，每个 token 只调用几个。对马上要生成的下一个 token，约 90% 能提前算准它用哪些模块；但要预测再往后第 64 个 token 用哪些，就只剩约 18%。据此提前缓存模块，能省 12%–14% 解码时间。</li><li><strong><a href="https://arxiv.org/abs/2612.12838" target="_blank" rel="noopener">让 AI 智能体改进一个已经能跑的方法，看改进在没见过的数据上还成不成立</a></strong>（北卡罗来纳大学教堂山分校）：80 个研究任务，智能体有 12 小时改进现有方法，再用隐藏数据验证。最强系统平均 48.7 分（起点 0、参照解 60、上限 100），所有系统在隐藏数据上都掉分。</li><li><strong><a href="https://arxiv.org/abs/2612.06851" target="_blank" rel="noopener">一个发布时看着安全的模型，用着用着会自己变得不安全</a></strong>：有些智能体会把做过的事记进一块“记忆”、以后再读出来参考。恶意方发布的模型会在正常回答里悄悄埋暗号，暗号被写进这块记忆、日后又被读回，就触发后门。这样折腾下来，有害回答率从 5% 以下升到约 90%。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>98</b> 篇候选 → 选出今天这一篇，读了全文 <b>8.3 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 21/21 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>6</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>4</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文说，现在给大模型做的「遗忘」基本都没真把知识删掉，只是藏起来了。证据是：让模型重新学回被忘掉的事实，只需要从零学会一件新事实所需步数的两三成，比学新东西便宜得多，说明知识一直在里面；甚至同一个问题多问几遍就能让它冒出来。</li><li>没弄明白的部分：「步」到底指什么样的训练动作、为什么它能当成本的衡量单位，文章没明说，只能靠直觉理解成「费劲程度」。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「数到第几步模型能重新答对其中一半」全文核心指标靠「步」来算，但没说一步是什么训练动作，不懂训练的人只能当成模糊的「费劲程度」来猜。</li><li>〔停一下〕「只在使用时去掉模型内部的一个方向」「模型内部的一个方向」是什么、怎么去掉，没有任何铺垫，读者会愣一下不知道指什么。</li><li>〔停一下〕「发布时看着安全的模型，可以在智能体靠记忆自我进化后变得不安全」「靠记忆自我进化」这半句信息密度高又没解释，整句要回读一遍才拼得出因果。</li><li>〔停一下〕「它们学回来的速度，比真删掉之后该有的速度还快」「真删掉之后该有的速度」指的是标尺模型，但这里换了说法，读者要回去对照才反应过来这是同一个基准。</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「每次都忘得干净的 24 种组合里，有 15 种明确属于」前文只讲了一个方法一个跑分，这里突然冒出‘24 种组合’，不知道是方法×模型还是别的，数字来历不明。</li><li>〔停一下〕「九种方法里有一种（论文里叫 AdaPop）」全文前面都在说‘一种遗忘方法’，到最后才说有九种方法，读者没有被预告过这个规模。</li><li>〔停一下〕「他们用两套难易不同的假事实来夹出一个参照范围」‘用两套假事实夹出参照范围’怎么个夹法，读一遍想不明白操作过程。</li><li>〔停一下〕「另有一个和 RMU 相关的现象」RMU 没解释是什么，读者只能猜是某个方法名。</li><li>〔停一下〕「下一个 token 约 90% 可提前预测，往后 64 步只剩约 18%」预测的到底是‘用哪几个专家’还是‘token 本身’，‘往后 64 步’指什么，一眼读过去容易混。</li><li>〔停一下〕「问它某公司的外部审计方，它只答“公司”」‘外部审计方’这个例子本身要停一下才明白是在说答得含糊、丢了关键词。</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming：视频生成发布，点赞最高但不是模型行为研究，不在读者的方向里。</li><li>CausalViT: A Native Causal Vision Encoder at Million-Token Scale：视觉编码器架构，属于图像方向，不是语言模型行为。</li><li>PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?：面部状态感知的垂直评测，离读者的对话产品太远。</li><li>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky：城市世界模型/视频生成，不是读者关心的模型本身。</li><li>Agentic Geometric Perception：3D 几何感知智能体，偏视觉应用，不讲语言模型为什么这样表现。</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 10 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
