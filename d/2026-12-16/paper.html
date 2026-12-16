@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-16</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 16 日 · 星期三</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：多个 AI 一起商量做决定，常常不如一个人单独做，因为它们都在重复彼此都知道的事，把只有某一个掌握的关键信息淹没了。</li><li><strong>凭什么</strong>：让每个 AI 开口前先亮出手里有哪些信息、之后只说别人缺的那条，同一批题答对率从三成升到九成多；加到 17 个智能体仍有九成，老办法掉到一成。</li><li><strong>有什么用</strong>：让多个智能体协作时，加人不一定更好；真正有用的是让它们先知道彼此已有什么，再只补充新东西。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">AI 越商量越随大流——都在重复大家都知道的事，没人听见那条只有一个人掌握的关键信息</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.24280" target="_blank" rel="noopener">More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows</a></span><span><b>作者</b>Enhao Huang 等 7 人（论文首页未标注机构）</span><span><b>发布</b>2026-12-15</span><span><b>为什么选它</b>它说清了一件反直觉的事：多个智能体一起商量，为什么常常不如一个，而且加的智能体越多越糟。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>你可能遇到过这种情况：一个问题交给单个模型能答对，拆给几个智能体分工讨论，反而答错了。做多智能体产品的人尤其会碰到——一个协调者派出一批子智能体各自查一块、再汇总，结果不如把所有材料塞给一个模型。</p><p>这篇论文研究的就是这种失败，并指出它发生在一类很具体的任务上：关键信息分散在不同智能体手里，而大家共有的那部分信息恰好指向一个错的答案。它借用社会心理学研究人类小组的老现象来命名——每人都有一份相同材料，另外各自还掌握一条别人不知道的信息，只有把这些独有信息拼起来才能看出正确结论，但小组讨论往往拼不出来。论文把这种任务叫作“隐藏线索”任务（hidden profile）。以前的研究只把原因归到“智能体没推测出别人知道什么”，这篇想弄明白更底层的事：失败是怎么被讨论本身制造出来的，为什么智能体越多越糟。一个单独的智能体拿到全部信息能答对八成（80.7%），同样的信息分给几个智能体讨论只剩三成。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>论文的题库每道题这样搭：给一个场景、三四个选项。信息分两类。一类每个智能体都拿到，叫共享信息，有三到八条，单看会指向一个错的选项。另一类是每个智能体各自独有的一条，叫隐藏信息；只有把大家的隐藏信息都摆出来，才能看出正确选项。所以正确答案天然是“藏着的”，除非那几条独有信息在讨论里都冒出来。</p><p>讨论这样跑：几个智能体轮流发言，每条消息限一两句话、所有人都看得到，转五轮，最后各自投票。论文去读这些发言，发现智能体几乎都在说对方已经知道的事——要么对方自己手里就有，要么前面已经有人说过。论文把“说对方已经知道的内容”叫作回声（echo）。四个智能体时发言里有 87% 是回声，加到十七个升到 98%。</p><p>问题就出在这里。每条共享信息每个智能体手里都有一份，所以智能体越多，它被重复的次数越多；而一条隐藏信息只有那一个人有，最多被说一次。于是智能体一多，共享信息的分量被堆得越来越重，正确答案越发被盖住。这不是哪个智能体偏心——论文数过，轮到发言时，智能体平均会说出自己手里独有信息的 61%、共享信息的 49%，反而更愿意说独有的，可讨论整体还是倒向共享信息，因为那条人人都有。</p><p>针对这个，论文给的办法很轻。让每个智能体开口之前，先把自己手里每条信息按一套固定规则换算成一小段编号广播出去——同一条信息算出的编号总是一样，不同信息几乎不会撞成同一个，而编号只有 8 个字节、比整条信息短得多。所以不用把整条信息发出去，光比对编号就知道“我这条别人有没有”。比完之后，每个智能体只说别人缺的那条，同一条隐藏信息全程只被说一次。论文把这个事先互通底细的小动作叫作回传通道（back-channel）。它不用训练，不改讨论流程，每条信息只多花几个字节。</p><p>论文还做了个很干净的对照实验，确认病根确实是“重复别人已知的”。他们往四个智能体的讨论里塞进几个照剧本说话的“托”：一组只重复共享信息，一组重复某个智能体的隐藏信息，还有一组说等量的无关废话。结果很分明：加七个只重复共享信息的托，准确率掉 11.8 分；加重复隐藏信息的托，涨 27.4 分；说废话那组不升不降。害处来自重复大家已知的，不是因为话说得多。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现：只要让智能体事先互相亮底、之后只说别人不知道的，被淹没的关键信息就能救回来，而且决定不再随智能体增多而变差。</p><p>用 Gemma 4 这个模型跑，原来的讨论只答对 30.0%，用回传通道升到 93.8%；用 Qwen3.6-Plus 从 20.7% 升到 96.6%，而且字数比原来还少。四个模型上它都是最准的。更能说明问题的是智能体数量这条线：从 4 个加到 17 个（新加的只拿共享信息），原来的办法从 30.0% 一路掉到 10.2%，连一个弱参照都不如——让每个智能体只凭自己手里那点信息、连讨论都不讨论就直接投票，也有约 14%（这 14% 是比它弱得多的设定，不是前面那个拿到全部信息、答对 80.7% 的单个模型）。讨论反而把它们拖到这之下；用回传通道则一直稳在 91% 以上。</p><p>还有两个附带发现。一是只给智能体一句提醒“信息是分散的、注意信息不对称”几乎没用，答对率比回传通道低 20 到 62 个百分点（四个模型各不同），因为光被提醒，它还是不知道自己哪条正是别人缺的。</p><p>二是论文把好处拆开看来自哪一步，用的是同一批题、同一个 Gemma。先看最朴素的做法：让每个智能体第一轮就把全部信息一股脑亮出来，光这样就从 30.0% 升到 78.5%，因为那几条独有信息至少都露了面；但毛病是每个智能体又把共享信息抛了一遍。在这基础上再让智能体别重复发言里出现过的内容，共享信息全场只被抛一次，升到 85.9%。回传通道更进一步，一次都不抛、只说别人缺的，到 93.8%。四个数一路往上，差别只在共享信息被重复几遍：一股脑亮是每人各一遍、去重是全场一遍、回传通道是零遍。所以去重只能找回大约一半的好处，另一半非得知道对方手里有什么不可。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>测的模型里既有两个小开源模型（3B、4B 量级），也有两个通过接口调用的前沿模型。论文说更强的模型照样掉坑——前沿那两个用原办法只有 34.7% 和 20.7%。所以这不是小模型才犯的毛病。</p><p>几个边界要记住。题库只有 65 道，而且是特意设计成“共享信息会误导”的，现实任务不一定这么极端（论文另用真实网页文档搭了一套，回传通道也最准，但仍是它自己搭的）。整套实验假设智能体合作、如实报告手里有什么；若智能体会出错或故意瞒着，放行的信息还得再加一道可靠性判断，这点论文没测。编号只对一字不差的相同文本管用；同一条信息换了说法编号就对不上，得改用“各自列清单”的办法，效果打折。另外这是新论文，还没人独立重复过。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>最直接的一条：做多智能体协作时，“加人”不是稳赚的。几个智能体若共享了大量相同上下文，各自真正独有的那点东西很容易在汇总里被淹掉，人越多淹得越狠。</p><p>我的判断（从“光提醒没用、必须知道别人手里有什么”推出来）：搭协调者加子智能体的流程时，与其在提示词里写“注意信息分散、请充分分享”，不如在汇总前先让每个子智能体报一份“我手里有哪些要点”的简表，再让它们只补别人清单里没有的内容。论文测到的是“告诉它们彼此底细”有效、“只是提醒”无效；至于在你的产品里这么做能提升多少，论文没测，我不敢打包票。</p><p>另一条偏判断：当多个智能体的结论总是随大流、盖住某个智能体查到的独家信息时，别急着换更强的模型或加更多轮——论文里多轮和不限长度都救不回来，问题在“谁说的被重复了几遍”，不在“说得够不够多”。普通人直接用单个模型聊天不受这篇影响；它的价值是给做多智能体系统的人指出了一个具体病根和一个很轻的解法。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.21487" target="_blank" rel="noopener">从失败的尝试里榨出更好的搜索答案</a></strong>（Meta）：模型解题时，各自独立多试几次解法更多样，接着上次失败往下改更能吸取教训，两者各有短板。论文让模型在生成答案的每一步，把“独立试”和“接着改”两种方式的倾向做对比来选词，不用训练，在数学、代码等六套题上比纯独立试多对 3.3 个百分点。</li><li><strong><a href="https://arxiv.org/abs/2612.24625" target="_blank" rel="noopener">给智能体的长期记忆加一道“说不准就别乱答”的闸</a></strong>：现有的智能体记忆都假设几条冲突的事实里总有一个赢家，于是用新的覆盖旧的。论文指出证据往往排不出先后，这时记忆会给出自信但没根据的答案。它的办法是只有在所有合理排法下都成立才作答，否则就说“定不下来”并说明为什么，明显减少了乱答。</li><li><strong><a href="https://arxiv.org/abs/2612.18501" target="_blank" rel="noopener">让 AI 自己去做物理前沿研究，测它能不能真有进展</a></strong>（OpenRSI-Physics）：50 道物理研究题，其中 41 道是尚无定论的开放问题，每题配一个能自动核验进展的程序。跑 1200 次、每题六小时后，AI 在 41 道里的 30 道上超过了已有的研究参照，擅长严格证明和认证计算，不擅长提出新构造。过程中还产出 35 个经独立核验的新结果。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>81</b> 篇候选 → 选出今天这一篇，读了全文 <b>7.6 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：5 个出处链接全部来自所读材料；正文里的数字 30/30 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>5</b> 处会卡住的地方，其中读不懂的 <b>1</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>3</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：多个 AI 一起讨论做决定常不如单个 AI，因为它们都在重复大家共有的信息，把只有某一个掌握的关键信息淹没了，智能体越多越糟。凭借的是让 AI 先互通手里信息的编号、之后只补别人缺的那条，同一批题答对率从三成升到九成多，并用安插‘托’的对照实验证明病根是‘重复别人已知的内容’。</li><li>没弄明白的部分：回传通道里‘把信息文字换算成 8 个字节编号’具体怎么保证文字相同编号就相同、不同就不同，以及 8 字节算大算小，没太看明白，但不影响理解主要结论。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「说出 61% 的隐藏信息，只说出 49% 的共享信息」两个百分比分别是‘占各自多少’没说清，读者一时看不出为什么这说明智能体更愿说独有信息</li><li>〔停一下〕「换算成一个很短的编号（8 个字节）」8 个字节是多是少、够不够区分看不出来，也不清楚换算用的是什么机制</li><li>〔停一下〕「比它们讨论之前各自凭手里那点信息单独投票还低（讨论前各自单投约 14%）」这个 14% 和前面单个模型拿全部信息答对 80.7% 是两种设定，读者要停下才分得清在跟谁比</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔读不懂〕「只让智能体别重复发言记录里已经出现过的内容，能把准确率从 78.5% 救到 85.9%」前面基线一直是 30%，这里突然出现 78.5% 这个新起点，读者对不上，以为是另一回事。</li><li>〔停一下〕「比单个智能体靠自己手里信息做决定还差」前文&#x27;单个智能体&#x27;是拿到全部信息得 80.7%，这里的&#x27;单个智能体靠自己手里信息&#x27;是另一个弱基线，读者分不清是哪个。</li><li>〔停一下〕「8 个字节，论文用的是哈希值」哈希值没解释；读者虽能从后文&#x27;算出来的编号一样&#x27;反推，但会先愣一下。</li><li>〔停一下〕「这种提示法比回传通道低了 20 到 62 分」&#x27;分&#x27;是指百分点吗，范围这么宽是因为分了几个模型还是别的，一时拿不准。</li><li>〔停一下〕「在每个字的层面上做对比取舍」&#x27;每个字的层面上做对比取舍&#x27;具体指什么操作，读一遍没抓住。</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>360°-JEPA: Latent Prediction Is All You Need：全景视觉编码器预训练，和理解模型行为、怎么用模型没关系</li><li>Coding2Anything：点赞最高但是把代码智能体往各领域铺的综述式论述，没有能一句话复述的实证发现</li><li>LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence：医疗垂直方向的发布报告，不在选题范围</li><li>Qwen-Image-2.1：开源图像生成模型发布，不是这次要讲的模型行为研究</li><li>NexTron: Next-Generation Training Engine for Frontier Models：训练引擎的系统和内存优化，纯工程不改变怎么理解或使用模型</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 9 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
