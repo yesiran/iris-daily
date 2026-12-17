@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-17</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 17 日 · 星期四</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：模型答得对、也切题，但常把你此刻最想要的那句埋在一长段内容里，而且猜不准你会盯住哪句。</li><li><strong>凭什么</strong>：用 4 万多个真实对话轮，让模型猜用户下一句会回应哪几行。最强的模型第一次就猜中也不到一半。</li><li><strong>有什么用</strong>：把模型预测的重点挪到回复开头，完成任务的来回次数比不挪时最多少约四成。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">模型答得对，却把你真正想看的那句埋在了回复中间</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.11568" target="_blank" rel="noopener">What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</a></span><span><b>作者</b>Yang Liu 等 13 人，复旦大学、上海创智学院、北京师范大学</span><span><b>发布</b>2026-12-07</span><span><b>为什么选它</b>它把“模型能不能预判用户此刻真正在意什么”做成了一个能打分的任务，并测了现在的模型到底行不行。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>你一定遇到过这种情况：问 AI“这个方案做完了没”，它回你一长段——改了哪些代码、还有哪些后续选项、要不要再跑个测试——可你只想要一句“做完了”或“还差一步”。答案没错，也切题，但那一句被埋在中间，你得自己去扒。这篇论文研究的就是这件事：模型能不能预判“你此刻真正在意的是哪一句”。</p><p>过去的研究大多绕开了这个问题。有人研究怎么让回答更简短，有人研究模型该不该主动追问，有人给模型建用户画像和长期记忆。但这些基本都假设用户会把每条回复从头读到尾。这篇论文想测的是另一件事：人读一段回复时，注意力其实只落在很窄的一小块上，模型猜不猜得到那一块在哪。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>研究者把它变成一个能打分的任务。拿真实的多轮对话，在某一轮，助手给了一段分成很多行的回复。把用户紧接着说的下一句藏起来，让模型只看前面的对话和这段回复，猜用户接下来最可能针对哪几行做回应。然后拿用户真实的下一句来对照：用户实际回应了哪几行，那几行就是标准答案。</p><p>这里要说清模型是怎么给答案、又怎么打分的。模型给出的不是一个答案，而是一串猜测，从它最看好的排到最不看好的，每一条猜测可以是一行、也可以是几行捆在一起。打分只看排在第一位的那条猜测：只要它里面有一行正好是用户真正回应的行，就算第一次就猜中；排在后面的猜测再准也不算。论文把这个“第一条就猜中”的比例叫命中率。他们一共整理了 40375 个这样的对话轮，九成以上来自真实的软件工程协作记录，标准答案主要是用另一个模型自动标注、再拿人工抽检校准的。</p><p>论文里有个很说明问题的例子。助手回复里写着“注册已完成”，还顺手在一条脚注里提了个命令行小毛病。用户下一句直接追问那个毛病：为什么 --line 这类参数会失效。也就是说，用户真正在意的是埋在脚注里的那个毛病，根本没搭理“注册完成”。但几个主流模型都猜用户会盯着“注册完成”这句，只有专门微调过的版本挑中了脚注里的毛病。</p><p>研究者还把所有对话轮分成两类：用户在意的点正好落在回复最后一行的，和落在回复中间、后面还跟着内容的。后一类占了将近一半（46.34%），也更难——因为模型没法靠“反正挑最后一行”蒙对。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现：模型答得对、也切题，但猜不准你此刻盯着哪句，尤其当那句在回复中间时。</p><p>测下来，八个模型第一次就猜中的比例整体都不到一半，最高的 Claude-Opus-5.5 是 43.71%。这里要先说清一件事，不然容易看岔。测试集里有一半多的轮次，用户在意的点正好落在回复的最后一行。所以一个什么都不懂、永远只押最后一行的规则，会把这一半多全押中、另一半全押错，整体命中率就是 54.59%。这个 54.59% 其实就等于“焦点在末尾”那类轮次的占比，不代表它看懂了什么，只说明“押末尾”这一招在一半场合刚好管用。</p><p>真正的问题出在两头。一头是焦点在末尾的轮次。模型其实大多也把最后一行写进了猜测名单，只是没把它排在第一位，而是先列了靠前的几行；打分只看排第一的那条，于是最后一行没被算上，模型反而输给了那个只会押末尾的笨规则。另一头是焦点在中间的轮次：最会的 GPT-6.1-Sol 也只有 45.71%，谁都抓不准。另外两个数字也值得记：用户的注意力本来就很集中，有 87.2% 的轮次只盯着一行；而且用户在意的那一行后面要是还跟着内容，几乎没人主动去看——主动提起或用上的不到 1%。</p><p>还有一点：模型通用能力更强，在这件事上不一定更强。焦点在末尾时，越强的模型越准；但焦点在中间时，这个关系就弱了很多。</p><p>第二个发现跟做产品直接相关：把重点挪到开头真的管用。研究者先验证了“读不全确有害”——让一个模拟用户每条回复只读前面一部分，读得越少，任务完成率从读全文时的 60.53% 一路掉到只读一点点时的 14.04%。然后他们不动一个字，只把模型预测的重点行挪到最前面。结果是：预测得准的时候，完成同一个任务、用户和助手来回的次数，比不挪动时最多少了约四成（42%），完成率也拉回到接近“全文都读”的水平。但这个好处来自“把真正重要的行挪到前面”，不是随便换个顺序：随机打乱、或者永远把最后一行提到前面，反而让完成率更低。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>测的是 2026 年的一批前沿模型（Claude、GPT、GLM、DeepSeek、Qwen 等八个），作者不是在评自己家的模型。</p><p>“用户在意哪几行”这个标准答案，是从用户下一句话倒推出来的，不是真去追踪用户眼睛看了哪。作者自己说了，这只是行为上的近似，不等于用户读的时候真实的注意力；而且这些标签大部分是另一个模型打的，再拿人工抽检校准（和人工约八成一致）。</p><p>数据九成以上来自写代码的协作场景，作者承认别的领域还没覆盖。“读不全就完成得差”那个实验里，“用户”也是一个模型在模拟只读前半段，不是真人。这是篇新论文，还没有别人重复验证过。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>我的判断：从“把重点前置能减少来回”这个结果出发，提示词里值得写清楚“第一句先直接回答，细节放后面”，而不是笼统要求“精简”。因为论文里真正有效的是把模型准确挑出的重点行挪到前面；随便把某几行提前（比如永远提最后一行）反而更糟。论文还顺带发现，回复越短的模型，抓中用户中间焦点越准，这也支持“先给结论”的做法。</p><p>我的判断：选模型时别假设“换个更强的模型就能解决抓重点”。论文发现通用能力强只在“焦点在末尾”时帮得上忙，焦点在回复中间时强模型也没明显优势。</p><p>论文还发现，给模型加用户画像、长期记忆、角色扮演这些办法，对“抓此刻的焦点”几乎没帮助——因为画像记的是跨会话的长期习惯，而用户此刻的追问往往是被当前这条回复临时激发的。我的判断：想让模型更懂“你现在要什么”，靠堆历史记忆可能不对路，关键还是对当前这条回复的即时理解。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.25599" target="_blank" rel="noopener">有一类模型靠把同一段计算反复跑几遍来多想，但多跑一遍大多只是加强原答案、很少改它</a></strong>（伊利诺伊大学厄巴纳-香槟分校）：有一类模型会把内部的同一段计算反复跑好几遍（叫循环语言模型），想多跑几遍、多算一点、答得更准。作者发现多跑一遍大多只是把原来最看好的词保留下来、更有把握，真正改掉的很少，是加强而非改写。同样算力下，让模型多写思考过程比多跑几遍更能提高做题准确率。</li><li><strong><a href="https://arxiv.org/abs/2612.26372" target="_blank" rel="noopener">一边正常回答问题，一边顺手把长文档记进模型，省掉单独训练</a></strong>：把一份长文档“记”进模型，通常要单独训练一个外挂小模块再挂上去。这篇让模型在正常回答问题、本来就要跑的那遍计算里顺手学出这个外挂。3 个分类任务上用 Mistral-7B 达到 81.6%，和把文档直接放进上下文的 81.9% 几乎一样，之后更省显存、更便宜。</li><li><strong><a href="https://arxiv.org/abs/2612.20844" target="_blank" rel="noopener">让长上下文能主动删掉作废内容，又不伤一直有用的事实</a></strong>：长上下文里既要留住一直有用的事实，又要丢掉被改写、作废的内容。这篇让模型能有选择地把过时内容从记忆里删掉，同时保住长期事实。冻结的 Qwen3.5-9B 上只加极少参数，在一个长文本测试集（LongBench v2）上拿到 54.87%，高过保留全部内容时的 53.28%，还把 26 万 token 的状态压到 689 MB。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>83</b> 篇候选 → 选出今天这一篇，读了全文 <b>7.8 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 21/21 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>8</b> 处会卡住的地方，其中读不懂的 <b>1</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>5</b> 处，其中读不懂的 <b>1</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：大模型回答往往既对又切题，却把用户此刻最想要的那句话埋在一长段里，而且猜不准用户会盯住哪几行。依据是用 4 万多个真实多轮对话（九成来自写代码场景），让模型猜用户下一句会回应哪几行，再拿用户真实的下一句对照，结果最强模型第一次猜中也不到一半。进一步把预测的重点行挪到回复开头，不改字，完成任务的来回轮次最多少了约四成。</li><li>没弄明白的部分：命中率这个指标到底是看模型排在第一的那一组、还是看整个排序，和后面说的‘把靠前的行排在最后一行前面导致更差’之间的关系没完全对上。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔读不懂〕「模型本该比这个笨规则更强，实际却更差——因为它们常常把靠前的行排在最后一行前面」前面说命中只看最看好的一组里有没有命中行，这里却突然变成排序问题，读者接不上为什么会‘押不中末尾’。</li><li>〔停一下〕「光靠“押最常见的那种情况”，整体就能蒙对 54.59%」上一句刚说最后一行占 53.66%，这里却是 54.59%，两个很接近又不同的数字放一起，读者会愣一下不知差别从哪来。</li><li>〔停一下〕「用户真正在意的那一行之后、回复里还跟着的内容，他主动提起或用上的不到 1%」这句定语套得太长，读者要回读一遍才明白说的是‘焦点行后面的内容几乎没人看’。</li><li>〔停一下〕「完成任务要的来回轮次最多少了约四成（42%）」少四成是跟什么比没点明，是跟不前置时比还是跟读全文比，读者得自己推。</li><li>〔停一下〕「靠反复套用同一组层多算几遍」‘同一组层’对不懂训练细节的读者是个没解释的内部结构词，只能猜大概。</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔读不懂〕「循环语言模型里，每转一圈不等于一个推理步」没解释什么是循环语言模型、为什么会一圈圈转，整条看不懂</li><li>〔停一下〕「永远只挑最后一行的笨规则，整体能蒙对 54.59%」笨规则分数比最强模型还高，和前文说模型猜不准像是矛盾，得回看才理顺</li><li>〔停一下〕「模型排在最前面的那一组猜测里，只要碰到任意一行标准答案」没说这一组有几行，命中率是怎么个算法要读两遍才明白</li><li>〔停一下〕「焦点点之后的内容，用户主动理会的不到 1%」焦点点是什么没点明，这句要缓一下才懂</li><li>〔停一下〕「这个好处靠的是“猜得准”，不是单纯重排」前面还叫由准确预测驱动的重排，两种说法绕一圈才对上</li><li>〔停一下〕「保留并提高首选词占 42%–68%，换掉只占 3%–22%」两组百分比范围给得突然，看不出是多是少、说明什么</li><li>〔停一下〕「让模型在正常推理的同时几乎只靠一次计算学出小适配器」小插件、小适配器没解释，这句一次计算怎么就学出来了看不明白</li><li>〔停一下〕「给注意力加“按键擦除”，丢掉过时内容又不伤长期事实」按键擦除是个比喻，读者得猜它到底指什么机制</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>360°-JEPA: Latent Prediction Is All You Need：点赞最高但讲的是全景视觉编码器，跟对话模型的行为无关。</li><li>HiDream Video：视频生成技术报告，不在读者关心的模型行为范围内。</li><li>Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI：具身机器人安全评测，属于垂直机器人方向。</li><li>LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence：医疗垂直模型发布，不选行业应用。</li><li>NexTron: Next-Generation Training Engine for Frontier Models：训练系统/内存架构优化，属于纯系统层面，不讲模型行为。</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
