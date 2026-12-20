@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-20</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 20 日 · 星期日</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：预测下一个词，很大一块其实是“查最像的历史片段”这种记忆活，不全靠算。</li><li><strong>凭什么</strong>：查历史表＋找最像的历史片段＋一个极小模型，拼在一起在一个 CPU 核上每词不到一毫秒，比体积五倍、慢十倍的模型还准。</li><li><strong>有什么用</strong>：一个核、逐词生成的场景（笔记本、嵌入式、共享服务器），不一定要大模型或显卡。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">预测下一个词，一大半靠“查最像的历史”就够了</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.28930" target="_blank" rel="noopener">Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core</a></span><span><b>作者</b>Antal van den Bosch 一人（首页未标注机构）</span><span><b>发布</b>2026-12-17</span><span><b>为什么选它</b>读完会明白：模型逐词预测里有很大一块其实是查记忆，不一定要靠更大的模型算出来。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>你在笔记本、手机或者一台和别人共用的服务器上跑模型时，常常只有一个 CPU 核可用，一次吐一个词，不能把很多请求攒成一批一起算。这正是神经网络模型最吃亏的场景：每吐一个词，都得把模型从头到尾过一遍。</p><p>这篇论文给自己定了一个很死的预算：在一个服务器 CPU 核上，每生成一个词最多花一毫秒。然后问：在这么紧的预算里，预测下一个词能做到多准？</p><p>作者注意到一件事：一个很小的模型（1400 万参数），它每吐一个词，有三分之二的时间花在最后一步——把内部算出的数字跟词表里五万个词逐个比一遍，算出每个词的可能性（论文里叫输出层）。这一步最贵。而另一条老路子是“查记忆”：把见过的文本片段存起来，预测时直接查最像的，几乎不花时间，但它只看得到前面四个词，记不住话题、离得远的语法、句子开头。作者想把这两样拼起来。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>拿一次预测走一遍。要吐下一个词时，系统同时问三个地方。</p><p>第一个是一张查找表。它在两亿多个词的文本上训练过，按“前面四个词是什么”来记，查出来告诉你：历史上这四个词后面最常跟哪些词。查一次约 0.02 毫秒。</p><p>第二个是相似度搜索。那个小模型读到当前位置时，内部会算出一串数字，记录它此刻在处理什么（论文里叫隐藏状态）。作者事先把八千多万个这样的数字串存了下来，每串都配着“当时后面实际跟的那个词”。预测时，就拿当前这串数字去找最像的 64 个，看它们当时后面各跟了什么词，让它们投票。</p><p>第三个才轮到那个最贵的输出层。前两个地方加起来会提名几十个候选词（平均约 32 个）。输出层这时只给这几十个词打分，而不是给全部五万个词打分——省掉的就是那三分之二的开销。</p><p>最后把三方的意见加权一投：查找表占两成，相似度搜索占六成，输出层占两成，分最高的词就是答案。判断好不好，就看在一批它没见过的网页文本上，吐出来的词跟原文真正的下一个词对上的比例。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心结论：这套组合在一个 CPU 核上每词只花 0.76 毫秒，猜中下一个词的比例到了三分之一（33%）。把同一个小模型当普通模型直接用，只猜中四分之一（25%），每词还要花 1.19 毫秒，比这套组合的 0.76 毫秒更慢。更意外的是，它还赢过一个 7000 万参数的模型——那个模型有它内部小模型的五倍大，跑一个词要 7.8 毫秒，比这套组合慢十倍，也只猜中 29.5%。</p><p>有一个数字最能说明“这是记忆活”：那张只看前四个词的查找表，自己单独用就有 26.2%，已经高过普通小模型的 25%，而它只花 0.02 毫秒。相似度搜索和输出层再往上加七个百分点，到 33%。</p><p>至于为什么光靠“查最像的历史”就能压过一个大五倍的模型，论文没有完全讲透，只给了两条旁证：查找表单独就赢过小模型；往记忆里加文本，猜中的比例还会一直涨（就是下面第二个附带发现）。我的判断：记忆里直接存着八千多万条“相似情况下当时真正跟了哪个词”，相当于现成答案；模型再大，也还是每次临时算一遍，手上没有这份账本。</p><p>两个附带发现。一是光想快，不需要记忆。作者照搬了一个现成的加速办法：事先把词表里五万个词分成若干组，再训练一个小判断器，让它看一眼小模型算出的那串数字（隐藏状态），就直接说该给哪一组词打分，只打这一组。这样也能压进一毫秒（0.42 毫秒），但它的准确率只能逼近、超不过那个普通小模型的 25%（它自己是 24.7%）。所以省时间靠别的办法也行，靠记忆挣来的是那多出来的八九个百分点准确率。二是往记忆里塞更多文本，准确率一直在涨，而每个词花的时间不变——因为每次搜索实际比较的条数是固定的，数据多了只多占内存，不多花时间。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>测的都是很小的模型。1400 万、3100 万、7000 万参数，离今天最强的那批差着几个数量级。有位网友（visarga）在评论区点出关键：这套办法的好处来自省掉那个最后打分步骤，而模型越大，这一步占的时间比例越小，能省的也越少——换句话说，放到大模型上未必还有这么大便宜。</p><p>好处只在“预测下一个词”这一件事上。作者自己也诚实地列了出来：在考语法对错、阅读理解、逻辑推断的那几套题上，这套组合追不上它内部那个小模型，顶多打平。</p><p>问题出在相似度搜索这一步。比如英语里，一个动词该用单数还是复数形式，取决于前面的主语，而主语可能在好几个词之前。相似度搜索去找“最像的历史片段”时，主要看紧挨着的那几个词像不像，就容易漏掉更前面那个真正定调的主语。可这个信息其实小模型自己是有的：作者另外训了一个简单的判别器，专门从那串内部数字（隐藏状态）里读“这里该用单数还是复数”，几乎每次都读对（96% 到 100%）。也就是说小模型“知道”，只是相似度搜索这一步没用上它，反被表面相像带偏——所以一旦改靠搜索，就追不上小模型本来的水平。</p><p>还有几点。记忆占的内存不小，满配要 18 GB（一位网友 dropdropteam 也提到这点改变了“小模型”的印象），不过论文显示小得多的记忆也已经超过普通模型。论文只有一位作者，是他自己这一条线工作的延续，没有别人重复验证。评测文本和记忆来自同一个来源，作者说换到百科类文本领先就变小了，更远的领域（法律、医疗）没测。另外作者在附录里说明，大部分实验代码和论文初稿是在他指挥下由一个 AI 编程助手写的，报告里的数字是从运行日志里读出来的。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>这篇最实在的价值，是把一件平时模糊的事说清楚了：我们以为模型“懂”的很多东西，有一大块其实是“在见过的材料里找最像的，看当时后面跟了什么”。那张只看四个词的查找表能赢过一个小模型，就是证据。</p><p>我的判断（从“好处只限于预测下一个词、追不上它内部那个小模型的理解能力”这条推出来）：如果你做的是输入法补全、搜索框提词、代码补全这类“接着往下写一个词”的产品，而且要在端侧或者没有显卡的机器上跑，这篇说明你不一定非要塞一个大模型或上显卡。但如果你要的是听懂指令、按要求推理，这套办法帮不上——它擅长的是接话，不是理解，这两件事在这篇论文里是分开测、结论相反的。</p><p>另一个可以带走的直觉：给模型更多上下文、更多例子之所以有用，部分就是在喂它“可供比对的相似片段”。这不是这篇论文直接测的，是我从“记忆越多越准、且不额外花时间”这条往外推的，仅供参考。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.21970" target="_blank" rel="noopener">让题目在训练中自动调难度，训出更会做长任务的智能体</a></strong>：训练做长任务的智能体时，固定题目要么太容易要么太难，都给不了学习信号。这篇让一个编程智能体读模型的尝试过程，在线改写每道题。只用 1235 道种子题，把一个 90 亿参数模型在一套命令行任务跑分上从 22.2% 提到 40.2%，远超固定题目的 31.0%。</li><li><strong><a href="https://arxiv.org/abs/2612.25628" target="_blank" rel="noopener">考 AI 能不能独立做实验、会不会发现测坏了</a></strong>（Scale AI）：做了一套题，让智能体在预算内选测什么、读数据、判断该报结果还是停下求助。测了 12 个模型，最好的一个（GPT-6 Astra）在 90 类任务里只有 15 类每道都过；一半的失败是把噪声当信号、证据不够就下结论。</li><li><strong><a href="https://arxiv.org/abs/2611.09218" target="_blank" rel="noopener">让智能体边干长任务边改自己的工具脚本</a></strong>（Microsoft Research）：不事先固定工具脚本，而是让智能体在任务进行中随时改。在一套软件性能优化的题上，四小时内平均提速 1.70 倍，强过最好的对照办法（1.54 倍）。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>62</b> 篇候选 → 选出今天这一篇，读了全文 <b>3.9 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 28/28 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>4</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>4</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文说，预测下一个词有一大块其实是‘查最像的历史片段’的记忆活，不全靠模型算。证据：用查找表＋相似度搜索＋一个极小模型，在一个 CPU 核上每词不到一毫秒，猜中率到 33%，比直接用那个小模型（25%）和一个体积五倍、慢十倍的模型（29.5%）都高；而且只看前四个词的查找表单独用就有 26.2%，已超过小模型。</li><li>没弄明白的部分：为什么‘查最像的历史’能让组合比大五倍的模型还准，文章只给了查找表赢过小模型这一条证据，机制上没完全说透。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「查一次约 0.03 毫秒」这里说查找表 0.03 毫秒，下一节又说它只花 0.02 毫秒，两个数字对不上，读者会回看一眼。</li><li>〔停一下〕「它比一个体积五倍、慢十倍的模型还准」五倍、十倍是跟哪个模型比没明说，读者得自己推是跟那个 1400 万的小模型比。</li><li>〔停一下〕「只有四分之一（25%），还更慢」“还更慢”没说比谁慢，读者要自己想到是比组合办法的 0.76 毫秒慢。</li><li>〔停一下〕「查表＋相似度搜索＋一个极小模型」开头摘要一次抛出三样东西，‘相似度搜索’在这里还没解释，读者先愣一下、要等到后文才懂。</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「它找到的最近邻跟着最近几个词走，而决定语法一致的那个词往往在更前面」“最近邻”“决定语法一致的那个词”都是突然冒出的说法，一句里塞了两个新概念，要回看才明白是在解释为什么搜索会出错</li><li>〔停一下〕「那个词的信息其实在隐藏状态里（用一个简单办法去读，能以 96% 到 100% 的准确率读出来），只是搜索没用上」“读出来”的是什么、谁去读、这跟前面的准确率结论怎么接上，中间少一步，括号里的数字让人愣</li><li>〔停一下〕「训练一个小部件，直接猜该给哪一小撮词打分」“小部件”是什么、怎么就能猜该给哪撮词打分，说得太虚，读者想不出它具体是个啥</li><li>〔停一下〕「它的准确率只能逼近、超不过普通模型（24.7% 对 25.1%）」前面说普通小模型是 25%，这里又写成 25.1%，同一个东西两个数，读者会怀疑自己记错了</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>360°-JEPA: Latent Prediction Is All You Need：点赞最高但是全景视觉几何的方向，不是读者关心的模型行为。</li><li>LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence：医疗垂直模型发布，属于不选的垂直应用。</li><li>NexTron: Next-Generation Training Engine for Frontier Models：纯训练系统/显存优化，和模型行为无关。</li><li>HiDream Video: Advancing Physical and Causal Intelligence...：视频生成技术报告，不是公认大跨越，暂不选。</li><li>Formally Verifying Signal&#x27;s Security at the Machine-Code Level：HN 热议但本质是形式化验证的工程应用，不讲模型本身，且 12-19 已提过。</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
