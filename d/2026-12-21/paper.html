@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-21</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 21 日 · 星期一</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：训练数据不一定要来自更强的模型——用几百行程序生成、保证正确的逻辑题，掺一小部分进去，就能让小模型的多步推理变好。</li><li><strong>凭什么</strong>：7B 模型掺 10% 这种题后，一套逻辑测试的答对率从约四成升到五成三，反超用同样数据训练、但没掺题的 14B、32B。</li><li><strong>有什么用</strong>：想提升多步推理，可以考虑在微调数据里加这类能用程序出题、又能用程序验对错的题，几乎不占成本，也不伤通用能力。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">几百行程序生成的逻辑题，掺进训练数据就让小模型推理反超大它几倍的模型</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.04365" target="_blank" rel="noopener">Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models</a></span><span><b>作者</b>Filipe Laitenberger 等 5 人，柏林洪堡大学</span><span><b>发布</b>2026-12-18</span><span><b>为什么选它</b>读完知道：补训练数据不一定要靠更强的模型，程序出的题就够。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>你大概见过模型在多步任务里中途掉链子：前面刚算出一个中间结论，隔了两步，它引用这个结论时却用反了，整条链子的答案就错了。这类错误不是因为模型不懂某个知识点，而是它没能把一个中间结论稳稳地带到底。</p><p>这篇论文想弄明白一件更底层的事：要让模型学会这种一步接一步的推理，训练用的数据，必须来自一个比它更聪明的模型吗？</p><p>现在给模型补训练数据，常见做法是找一个更强的模型来写题、写解法，再拿去教小模型。这有个天花板：学生最多学到老师的水平，老师写错的也会跟着学进去。论文试的是另一个极端——数据既不来自任何模型，也不含任何现实知识，而是用一个几百行的小程序直接生成：程序自己出一道逻辑推理题，自己一步步解出来，把解法写下来。因为是按规则造出来的，这些题天生就对，想要多少有多少。它们对一个通用模型到底有没有用，以前没人认真测过。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>论文里有一道程序生成的题，长这样：</p><p>“a 是钴蓝，a 朝东。如果 a 朝东并且 a 是钴蓝，那么 b 是枫木。如果 b 是枫木，那么 b 朝南。如果 b 朝南并且 b 是枫木，那么 c 是雪松。问：c 是什么？”</p><p>答案顺着规则一步步推就能得到（c 是雪松）。注意这里的词全是颜色、方向、树木，不牵涉任何常识，模型没法靠背过的知识蒙对，只能照着规则推。程序把推导过程写成解法，有两种写法。一种是大白话句子，像上面那样“因为 a 朝东、a 是钴蓝，所以 b 是枫木”一步步说下来。另一种写成带编号的公式证明：每行一个用符号写的结论，后面标明它是从前面哪几行推出来的，像数学课本里的证明。训练时最长的题要推到 25 步。</p><p>接下来是关键一步。他们拿一批正常的微调数据，把其中一小部分（从 1% 到 40% 不等）换成这种生成的推导题，总量保持不变，再用它微调模型。这样对比才干净：掺了题的模型和没掺的模型，数据一样多，只差在换掉的那部分。主要测的是 Qwen2.5-7B，也测了 3B 到 32B 的几个模型。</p><p>测试分两类。一类是现成的逻辑推理测试，比如一套叫 ProofWriter 的题库，给模型一堆规则和一个说法，让它判断这个说法是对、是错、还是无法确定。另一类是九项通用测试，看掺了逻辑题会不会把别的能力带坏。还有一个旁证：程序再出一批模型没见过的新题，看它能不能把解法写对、写到检查程序认可。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现：掺进这一小把程序生成的逻辑题后，7B 模型的推理反超了用同样数据训练、却大它几倍的模型。在 ProofWriter 的三步推理题上，同一个 7B 模型，不掺这种题时答对约四成（39%），掺进 10% 大白话推导题后升到约五成三（53%）。真正反常的是和更大模型的对比：用同样数据训练、却没掺题的 14B 和 32B，在这套题上只有约三成三（33%），比没掺题的 7B（39%）还低——更大的模型反而更差，论文没有解释为什么会这样。不管怎么说，掺了题的 7B（53%）比这两个大模型高出约 20 分。更进一步，掺了题的 3B 也超过了没掺题的 7B。</p><p>同时通用能力基本没动。除了前面那九项通用测试，他们还跑了另外 18 项，考的是知识、阅读、按指令办事这些能力；这两批加起来，掺题后的变化都在 3 分以内，只有一项写代码的测试掉了最多 4 分左右。</p><p>为什么会这样，论文看了模型的输出，找到两条线索。一条是前面说的“把中间结论带到底”。有一道连环推理题：一串人，每个人都评价前一个人说真话还是说谎，问最后一个人是真是假。不掺题的模型大多数时候会算对，但只要在某一步把自己刚写的结论读反，整条链就跟着错——比如第 2 步写出“Helene 说谎”，第 3 步却说“从第 2 步知道 Helene 说真话”，整题就废了。它大约每七道就被这样一处口误带偏一道。掺了题的模型很少再犯：这道题最终答对率从约 85% 升到约 98%。另一条线索是纠正偏好：不掺题的模型判断对错爱往“成立”上判，四道里三道都答“成立”；掺了题后尤其救回了正确答案是“不成立”的题——这类题原来只答对约两成，掺题后能答对约一半。</p><p>还有一个附带发现：他们拆开这些题，想知道到底哪部分在起作用。把逻辑换成不含逻辑的分步演算（比如竖式加法、排序的一步步过程），居然也能救回 ProofWriter 的大部分提升——看来“程序把中间步骤一条条写出来”这件事本身就有用，不一定非是逻辑。但有两样东西只有真正的逻辑题才给得了：让模型会写新题的解法，以及连环推理题上的大部分提升。另外，换成同样数量、由模型自己写的推理例子，效果只有逻辑题的五分之一左右。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>这些结论测的是开源的中小模型（Qwen、Llama、OLMo 这几个家族的 3B 到 32B），不是现在最强的那批闭源大模型，论文自己也没测后者。作者来自大学，评的是别人家的开源模型，不是自卖自夸；但目前还没有第三方重复过。</p><p>提升不是到处都有。模型底子越强，掺题的好处越小：32B 上的提升只剩 7B 的三分之一左右。换一套别的微调数据来打底也一样——如果这套数据本身就让模型在这些逻辑题上考得更高，掺题的好处就明显缩水，其中一套数据上甚至反而掉了 4.5 分。还有 OLMo 家族的一个模型，用前面那种带编号的公式证明来训练，推理反而降了 12 分，作者说暂时解释不了。提升也挑任务——只在“顺着一条链子把一个判断或状态带下去”这类题上明显，换成没有这种链条的逻辑题几乎不动。</p><p>还有几处作者自己承认的局限：训练数据最多到 20 万条。另外，微调之后模型通常还要再过一轮训练——拿有标准答案的题让它反复作答、答对给奖励（这一步叫强化学习），论文确认掺题的好处能挺过这一轮，但只在数学题上验过。写代码的能力会掉一点，部分是因为换掉了原数据里的代码例子。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>这篇论文主要是讲给训练模型的人听的，对日常写提示词没有直接可照搬的动作。但它有两点可以借走。</p><p>我的判断：遇到模型在多步任务里中途把前面的结论用反、带丢的情况（正是论文里那条“中间结论没带到底”的毛病），与其指望换个更大的模型，不如先想办法让它把中间步骤一条条写出来、而不是直接给结论。论文发现，哪怕是不含逻辑、只把每一步写出来的分步演算，也能救回大部分提升；这和你在提示词里要求模型“分步作答、每步写清”是同一个方向。这一条论文没有在提示词层面测过，是我从它的训练结论往外推的。</p><p>另一个可以记住的点：训练数据不一定要来自更强的模型。只要一类问题能用程序出题、又能用程序验对错（逻辑推导、算术、按步骤执行某个算法），就能近乎零成本地造出大量保证正确的训练数据——论文说最大那批 4 万道题，一个处理器核心两分钟就生成完了。我的判断：如果你的产品里有这种“规则明确、对错可判”的子任务，这是一条值得记下的低成本补数据思路。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.25872" target="_blank" rel="noopener">让 AI 直接改模型参数，并不能代替强化学习训练</a></strong>（悉尼科技大学）：有人提出让智能体不靠常规训练、直接改模型内部参数（权重）来提升推理。作者对比后发现，这主要是在修“答案格式和何时停下”，真正答对内容几乎没提升——收益集中在把一两个控制结尾和答案标记的 token 调了比例，和不训练、只约束输出格式的办法差不多。</li><li><strong><a href="https://arxiv.org/abs/2612.30946" target="_blank" rel="noopener">读模型内部数值来监控推理，比只看它写出来的推理更能发现问题</a></strong>（南丹麦大学）：作者训了一个“读取模型内部数值、回答关于它的问题”的模型，用来给另一个模型的推理过程挑危险苗头。发现这类读取器掌握的信息比它说出来的多；他们训出的监控器比只读模型写出的推理（在同样位置）更强，但还比不过读完整篇推理的。</li><li><strong><a href="https://arxiv.org/abs/2612.30467" target="_blank" rel="noopener">把两个微调模型的参数取平均合成一个，会悄悄丢掉各自独有的知识</a></strong>（北京航空航天大学）：合出来的模型总分可能比两个“父模型”都高，却丢了其中一方独有事实的三到五成。作者发现合并像个“只留共识”的筛子；若在合并前把训练量按分支平均分配，独有知识的保留率能从两三成提到七成到九成以上。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>81</b> 篇候选 → 选出今天这一篇，读了全文 <b>11.3 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 15/15 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>4</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>5</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：给小模型补推理训练数据，不一定要靠更强的模型，用几百行程序生成的、保证正确的逻辑题掺一小部分进去就行。证据是 7B 模型掺 10% 这种题后，ProofWriter 三步推理的答对率从约 39% 升到 53%，反超了用同样数据训练的 14B、32B，而通用能力基本没掉。</li><li>没弄明白的部分：“按位置看第四个人那步 92% 升到 98%”这条旁证，和前面说模型会把中间结论用反、错得很离谱的印象对不上——到底原来错得多严重，没完全弄清。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「推到第四个人那一步，原来有 92% 的题还对，掺题后升到 98%」前文说模型常把结论用反、错得厉害，这里原本就有 92% 对，提升只 6 分，对不上，读者愣一下这数字算大还是小</li><li>〔停一下〕「掺进去的题把它拉回到更接近真实答案的分布上」“拉回到更接近真实答案的分布”说得很虚，读者读完不知道具体改善成了什么样</li><li>〔停一下〕「反超用同样数据训练的 14B、32B」开头这句没说 14B、32B 是“没掺题”的，读者会以为是大模型全面比不过小模型，到正文才补上</li><li>〔停一下〕「换一个更强的训练数据集提升也明显缩水」“更强的训练数据集”没说强在哪、和前面哪个数据集比，读者得回看才接得上</li><li>〔停一下〕「OLMo 家族的一个模型用符号写法训练后」“符号写法”没明说就是前面那种“带编号的公式证明”，读者要往回找一下对应</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「而同样数据训练出来的 14B 和 32B，在这套题上只有约三成三（33%）」更大的模型用同样数据训练反而比 7B 不掺题（39%）还低，为什么大模型更差没交代，读者会愣一下</li><li>〔停一下〕「后续的强化学习只在数学题上试过」前文一直讲微调掺数据，这里突然冒出&#x27;强化学习&#x27;，读者不知道它是这套流程里的哪一步</li><li>〔停一下〕「九项通用测试加另外 18 项，变化都在 3 分以内」前面只说过九项通用测试，&#x27;另外 18 项&#x27;从哪来、是什么测试没交代</li><li>〔停一下〕「一种是带编号的符号证明，一种是像上面这样的大白话句子」&#x27;符号证明&#x27;只靠和大白话对比来理解，读者对它具体长什么样没概念</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>360°-JEPA: Latent Prediction Is All You Need：全景三维重建，属于视觉几何方向，不是读者关心的模型行为。</li><li>Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI：具身机器人安全评测，离对话模型太远。</li><li>NexTron: Next-Generation Training Engine for Frontier Models：训练引擎的系统与硬件优化，属于明确排除的类别。</li><li>AASIST4: A Large-Scale Study of Speech Deepfake Detection：语音伪造检测的垂直应用，不在选题范围。</li><li>HiDream Video：视频生成技术报告，没有一步公认的大跨越。</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 11 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
