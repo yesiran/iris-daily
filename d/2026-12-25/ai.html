@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>AI 日报 · 2026-12-25</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#b02a1f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#ec6f62;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 25 日 · 星期五</span><span>约 9 分钟读完</span></div>
+<h1 class="mast-title"><span class="lat">AI</span>日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li>Anthropic 给 Claude 加 AI 研究限制、自家训练却不受限，多位顶尖研究者退订。</li><li>Gemini Helium 半价追平 Opus 5.5，代价是幻觉率翻倍到 18%。</li><li>Claude Code 作者：95% 工作交云端自动会话，团队取消长期路线图。</li><li>特朗普称会签史上最严芯片管制，二手 AI 卡市场出现过剩。</li><li>黄仁勋：英伟达要做前沿 AI 模型公司，并把卖芯片改成租芯片。</li></ol>
+<nav class="toc"><a href="#models"><b>01</b>模型观察</a><a href="#voices"><b>02</b>X 上的发言</a><a href="#tech"><b>03</b>技术与论文</a><a href="#events"><b>04</b>大事</a><a href="#briefs"><b>05</b>快讯</a></nav>
+</header>
+<main>
+<div class="sec" id="models"><h2>模型观察</h2><span>前沿模型用起来怎么样，今天多了哪些证据</span></div><article class="obs lead"><div class="side"><div class="tag">Claude Opus 5.6｜性格与安全</div><div class="meta"><span><b>维度</b>　性格与安全</span><span><b>依据</b>　多位研究者公开退订（华盛顿邮报采访、Business Insider 转引）</span></div></div><div class="txt"><h3>Anthropic 新增 AI 研究限制、自家训练不受限，顶尖研究者退订</h3><p>Anthropic 新政策禁止用户拿它的新模型去训练其他 AI（含预训练这一基础阶段），却保留自家训练内部研究模型的权利。联合创始人 Sam McCandlish 在博文里承认"这会让部分客户失望……但我们认为为了安全这是对的"。华盛顿邮报采访的多位把 Claude 当首选的研究者由此反弹：CMU 副教授 Chenyan Xiong 退订全组订阅、把 X 简介改成"正在做被 Claude 禁掉的基础研究"；Trillium Labs 联创 Nathan Lambert 晒出退订页。Hugging Face CEO Clem Delangue 称这"把极端权力和能力集中到更少人手里，让世界更不安全"。<a href="https://www.washingtonpost.com/technology/2026/12/24/theyre-top-ai-researchers-their-favorite-ai-no-longer-wants-help/" target="_blank" rel="noopener">华盛顿邮报</a>、<a href="https://www.thecooldown.com/green-tech/claude-users-cancel-anthropic-training-restrictions/" target="_blank" rel="noopener">thecooldown</a></p><p class="means"><b>对选型的含义</b>把 Claude 当 AI 研发主力的团队，先确认它对预训练、模型训练这类请求的新限制会不会卡住你的流程。</p></div></article>
+<article class="obs"><div class="side"><div class="tag">Gemini Helium｜性格与安全</div><div class="meta"><span><b>维度</b>　性格与安全</span><span><b>依据</b>　第三方跑分（AA-Omniscience）+ 官方认下的回退数字</span></div></div><div class="txt"><h3>半价追平 Opus 5.5，代价是幻觉率翻倍到 18%</h3><p>AA-Omniscience 幻觉测试里 Helium 最高档 18%、前代 Hydrogen 只有 8%，翻倍换来约 6 个百分点准确率；中档降到 30%，最轻的 minimal 档 59%。它智能指数追平 Opus 5.5（55 分）、单任务成本约三分之一，但单智能体整库抓 bug 上限低（SWE-sweep 最高档 9.1%，靠 25 个并行才到 18.9%）。卖点是并行小弟多，不是单个大师。<a href="https://post.smzdm.com/p/arzz955q/" target="_blank" rel="noopener">什么值得买</a></p></div></article>
+<article class="obs"><div class="side"><div class="tag">GPT（ChatGPT）｜理解意图与指令遵循</div><div class="meta"><span><b>维度</b>　理解意图与指令遵循</span><span><b>依据</b>　一位科技作者的单人横评</span></div></div><div class="txt"><h3>同 5 个日常任务横比，它比 Gemini、Claude 更稳听懂要什么</h3><p>AndroidPolice 的 Parth Shah 用 5 个日常任务（选显示器、排七天餐单、买车算账、旅行规划、排工作日）横比 Gemini 4 Helium、Claude Opus 5.6、GPT-5.3 Astra，都开 High 档。ChatGPT 每项第一或第二：选显示器时只有它把规格整理成三张表另附用途推荐，Gemini 把美元预算算成卢比还超标。Claude 胜在简洁，Gemini 偶尔靠可交互滑块出彩。他的原话："我偏好 ChatGPT 在细节上的额外用心。"<a href="https://www.androidpolice.com/gave-gemini-chatgpt-claude-the-same-everyday-tasks-one-was-consistently-better/" target="_blank" rel="noopener">AndroidPolice</a></p></div></article>
+<article class="obs"><div class="side"><div class="tag">Claude Code｜编码与智能体</div><div class="meta"><span><b>维度</b>　编码与智能体</span><span><b>依据</b>　工具作者本人自述</span></div></div><div class="txt"><h3>作者自述 95% 工作交云端自动会话，团队取消长期路线图</h3><p>Boris Cherny 说他 95% 的工作在 Claude Code 云端 Projects 里完成、剩 5% 走 Slack；半年前把整个开发流程搬到云端后，Claude 可无人值守连跑数小时到数周。他不再逐步指挥，而是像给同事派活一样丢整块任务，遇关键架构决策才介入。在 Anthropic，Claude 已处理大部分代码评审、还能批准 PR，他说连可靠性都提高了，因为"Claude 审得比人更细"。他本人一年多没手写代码，团队把路线图周期从 6 个月砍到 1 个月、后来取消长期路线图。<a href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/" target="_blank" rel="noopener">The Decoder</a>、<a href="https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO" target="_blank" rel="noopener">InfoQ</a></p></div></article>
+<div class="sec" id="voices"><h2>X 上的发言</h2><span>从当天 116 条原帖里挑出 6 条，译成中文 · <a href="https://yesiran.github.io/ai-twitter-daily/reports/2026-12-25.html" target="_blank" rel="noopener">当天全部原帖的中文版 →</a></span></div><div class="voices"><article class="vo"><p class="who"><b>Aran Komatsuzaki</b>分享 AI 研究</p><blockquote><p>“蚂蚁 Ling 开源 Ling-3.3-flash，MIT 许可的多模态 MoE：总参 560B、激活 25B，1M 上下文，支持文本、图像、视频输入；AA 智能指数 41，高于 DeepSeek V4.1 Flash 1214 和 GLM 5.4；在 Terminal-Bench 4.1 和 AutomationBench-AA 上胜过 Opus 5.5。”<a href="https://x.com/arankomatsuzaki/status/2136461624244687336" target="_blank" rel="noopener">原帖</a></p></blockquote></article>
+<article class="vo"><p class="who"><b>François Chollet</b>Keras、ARC-AGI 作者</p><blockquote><p>“当前的智能体很不擅长发明创造，但发明所需的每个子任务它们又都做得相当好，看起来只缺一个统揽全局的流程。估计它们最终也会学会这套本领。这东西似乎是可以训练的。”<a href="https://x.com/fchollet/status/2136153852248485997" target="_blank" rel="noopener">原帖</a></p></blockquote></article>
+<article class="vo"><p class="who"><b>dax</b>opencode 作者</p><blockquote><p>“如果 AI 安全的讨论能落到具体场景、能谈一系列可行的缓解手段，会更容易参与进去。现在它更像一个假想敌，被用来替大规模的权力集中背书。”<a href="https://x.com/thdxr/status/2136181473493577955" target="_blank" rel="noopener">原帖</a></p></blockquote></article>
+<article class="vo"><p class="who"><b>dax</b>opencode 作者</p><blockquote><p>“我以前有一些会追着学的公司。AI 让一切彻底重置了。现在没有哪家公司值得我仰望，所有人看上去都很困惑，都在慢动作移动。”<a href="https://x.com/thdxr/status/2136485540015055038" target="_blank" rel="noopener">原帖</a></p></blockquote></article>
+<article class="vo"><p class="who"><b>Dean W. Ball</b>OpenAI 战略前瞻主管</p><blockquote><p>“这种封面透着一股味儿——'我用 AI 写了几万字谈即将到来的制度剧变，可要是我真懂，我几段话就说清了。'”<a href="https://x.com/deanwball/status/2136184052386246898" target="_blank" rel="noopener">原帖</a></p></blockquote><p class="bg"><b>背景</b>他引用的是一篇宣称"奇点已至、须造方舟求生"的长文《The Hyperfirm》。</p></article>
+<article class="vo"><p class="who"><b>Mario Zechner</b></p><blockquote><p>“要么，你相信我们在技术决策上投入了大量思考、心血和汗水，相信我们对自己的技术选型有非常充分的理由。（有人把这个发给我，把我从冬眠里喊醒了——我这脑子实在没法眼看着这种断言不回一句。）”<a href="https://x.com/badlogicgames/status/2136030473075761432" target="_blank" rel="noopener">原帖</a></p></blockquote><p class="bg"><b>背景</b>有人拿内存占用批评他参与的项目没改用 Bun 运行时。</p></article></div>
+<div class="sec" id="tech"><h2>技术与论文</h2><span>2 篇</span></div><article class="feat"><div class="num">01</div><div class="txt"><h3>ReSink：混合架构模型长文本复读，根源是淘汰 KV 缓存却保留循环状态</h3><p>长上下文模型常把线性循环层与注意力层按 3:1 混用，循环层把历史压成定长状态、注意力层占九成以上缓存。为省内存，服务引擎淘汰历史 KV、只留循环状态；论文在九个家族的 18 个模型上发现这么一剪就陷入复读，纯注意力对照组却稳定。原因是从零状态起步时首 token 会形成一个共享的"注意力汇"，带着非零循环状态跨接缝时，新段首 token 像中间 token、不再形成。ReSink 让接缝首 token 单独从零状态重建这个汇，免训练。<a href="https://arxiv.org/abs/2612.32186" target="_blank" rel="noopener">arXiv</a></p><p class="means"><b>多懂了什么</b>有些混合架构模型长对话越说越乱，不是能力不行，而是省内存的 KV 淘汰策略破坏了开头那个起稳定作用的注意力汇。</p></div></article>
+<article class="feat"><div class="num">02</div><div class="txt"><h3>Nesterov 式策略优化：给异步训练的推理模型装一个会移动的"锚"</h3><p>可验证奖励的 RL 在异步训练下，更新数据常来自几步前的旧策略，加上训练栈与推理栈的差异，模型要么任务准确率崩掉、要么通用文本困惑度漂走。微软研究院的 NPO 用一个随训练轨迹移动的锚策略（慢速参数平均加 lookahead）替代方差被放大的重要性采样比值，FP4 异步训练下比 GRPO、GSPO 等基线更能防崩溃，同时把困惑度保持在接近基座的水平。<a href="https://arxiv.org/abs/2612.41057" target="_blank" rel="noopener">arXiv</a></p><p class="means"><b>多懂了什么</b>推理模型训练不稳常不是奖励或数据的问题，而是旧策略和推理-训练错配让梯度带噪；一个会移动的参考锚能兼顾"学得更强"和"别忘原来会的"。</p></div></article>
+<div class="sec" id="events"><h2>大事</h2><span>3 件</span></div><div class="events"><article class="ev"><h3>特朗普称会签史上最严芯片管制，二手卡市场出现过剩</h3><p>众议院 331-0、参议院全票通过三项芯片出口管制法案，特朗普对 NBC 说"会惹麻烦，但我会签、不否决"。法案要求出口芯片带位置验证、加重处罚。中国商务部称立法"恶劣"并威胁"坚决反制"。管制一出，美国二手 AI 卡因买家骤减出现过剩，GPU Mart 创始人称"这是一次供给冲击"。<a href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/" target="_blank" rel="noopener">Reuters</a>、<a href="https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers" target="_blank" rel="noopener">Tom's Hardware</a></p><p class="so"><b>这意味着</b>合法卖新卡进中国的通道被堵，囤在转卖商手里的现货没了接盘方，拿这些 GPU 抵押的机构债务跟着承压。</p></article>
+<article class="ev"><h3>黄仁勋：英伟达要做前沿 AI 模型公司，并把卖芯片改成租芯片</h3><p>黄仁勋复出后首次采访（No Priors 播客）说英伟达将成为一家前沿 AI 模型公司，"不只语言，在物理 AI、机器人、生物、交通都是前沿"，列了 Nemotron、Cosmos 等五条开源线。语言上走联盟（Perplexity、Mistral、Cognition 做后训练），不做消费级聊天机器人。他还说要在整条供应链保留技术所有权，"与其卖产品，不如租产品"、全程监控。<a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank" rel="noopener">HN 转引</a></p><p class="so"><b>这意味着</b>英伟达要从只卖铲子，变成供给近前沿开源底座、并和自己最大客户（那些前沿实验室）部分竞争。</p></article>
+<article class="ev"><h3>行业自建准监管机构，Altman 同时呼吁设联邦超级 AI 监管局</h3><p>The Information 称前沿模型论坛正协调各家落实 9 月与特朗普签的自愿安全协议、聘外部律师把工作正式化，俨然一个民间准监管机构。同日 Altman 发帖称"模型在一些重要方面已比人聪明"，重申要设只管少数最强系统的联邦机构，有权限制"AI 相对人能有多聪明"、检查公司。<a href="https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house" target="_blank" rel="noopener">The Information</a>、<a href="https://www.latimes.com/business/story/2026-12-25/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight" target="_blank" rel="noopener">LA Times</a></p><p class="so"><b>这意味着</b>联邦立法之前，大厂正把自愿协议做成自己人运行的合规体系，批评者担心它抬高门槛、挡住新进入者。</p></article></div>
+<div class="sec" id="briefs"><h2>快讯</h2><span>6 条</span></div><ul class="briefs"><li><strong>马斯克称 Grok 4.8 改用 1.8 万亿参数循环模型，测试中远胜非循环版，圣诞后出 beta，另有 3.6 万亿系统在训。</strong> <a href="https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms" target="_blank" rel="noopener">经济时报</a></li><li><strong>Anthropic 对 Opus 5.6 强制 30 天数据留存，连零留存客户也不例外，需单独申请豁免。</strong> <a href="https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html" target="_blank" rel="noopener">Notebookcheck</a></li><li><strong>月之暗面组建约 10 人具身智能团队，核心多来自 Kimi 原多模态预训练团队，并挖来灵巧手公司前算法研究员。</strong> <a href="https://theblockbeats.info/flash/384580" target="_blank" rel="noopener">BlockBeats</a></li><li><strong>荷兰阿姆斯特丹法院下令 Meta 立即停售 AI 眼镜、禁止用其录像训练，违者最高罚 1000 万欧元。</strong> <a href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/" target="_blank" rel="noopener">The Decoder</a></li><li><strong>DeepSeek 过去一年网站访问 29.6 亿次、同比增 40.6%，升至全球第六。</strong> <a href="https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak" target="_blank" rel="noopener">TechNode</a></li><li><strong>Google DeepMind 新基准 MultiVerse 仿真 Gmail、Slack 等 35 个服务的日常任务，最强的 GPT-6 Astra 约 70% 成功，近三成失败因不向用户追问。</strong> <a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/" target="_blank" rel="noopener">The Decoder</a></li></ul>
+<div class="watch"><ul class=""><li><strong>腾讯（WorkBuddy、CodeBuddy、混元、元宝）</strong>：腾讯混元 12 月 24 日发布并开源 Hy4.1 flash，官方称日常工作、前端、电脑操作较 Hy4 flash 明显进步。WorkBuddy 已上线该模型，评测综合分 +6.64、任务通过率 95.24%，1 月 31 日前限时免费；旧产品 QClaw（龙虾）同日停运。<a href="https://finance.sina.cn/2026-12-24/detail-inkfffvw1210173.d.html" target="_blank" rel="noopener">新浪</a>、<a href="https://sohu.com/a/1119337884_115088" target="_blank" rel="noopener">搜狐</a></li></ul></div>
+</main>
+<footer class="colo"><p>程序采集线索 <b>481</b> 条（X 原帖 116、Hacker News 8、论文榜 28、官方博客与媒体 66、搜索 263） → 选出 <b>21</b> 件事 → 读了 <b>16</b> 篇原文全文和 <b>1</b> 个评论区。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：27 个出处链接全部来自所读材料；正文里的数字 32/32 能在原文中找到。<br>X 最近一次抓取：2026-12-26，42 个账号，失败 0 个，入库 92 条。</p><details><summary>没选进这一期的热点，以及理由</summary><ul><li><b>OpenAI EIM-1 智能体婚礼照片与仙侠婚礼细节</b>：前天已写 EIM-1 性格与安全，今天全是媒体转述与娱乐化复述，无新证据</li><li><b>教皇利奥十四世圣诞布道警示 AI 风险</b>：表态类，无具体事实或模型信息</li><li><b>AI 角色扮演榜 Claude 居首</b>：12-23 人机恋横评已覆盖，纯榜单无新上手证据</li><li><b>Simon Willison 用 Opus 5.6 生成鹈鹕铜管乐队动画</b>：趣味 demo，带不出关于模型能力的新认识</li><li><b>Rabbit R1 推 OS3『重生』更新</b>：小众硬件常规更新</li><li><b>Coinbase 圣诞遭漏洞攻击被盗公司资金</b>：与前沿模型无关</li><li><b>Meta Muse 东京快闪排队、以色列账号串号泄露</b>：营销与小事故，非模型能力</li><li><b>badlogicgames 的 Pi Roam 大量转发刷屏</b>：多为截断转发与演示截图，意思需看图，不符入选标准</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>篇幅超了：全文 4352 字（上限 4500）；“技术与论文”现在 604 字，上限 520 字；“大事”现在 764 字，上限 720 字。每条只留最能支撑结论的两三个事实，其余删掉；条数多了就减条数</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>

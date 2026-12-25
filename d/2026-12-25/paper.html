@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-25</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 25 日 · 星期五</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：让模型预判自己会不会顺着一个带偏见的说法往下说，它不是在查看自己，而是像外人一样从题目里猜。</li><li><strong>凭什么</strong>：把它的自我预判加进外人的预测里，几乎不提高准确度；让它先偷看自己答 15 遍的结果再预测，准确度就大幅提高。</li><li><strong>有什么用</strong>：让模型自查偏见这类提示词，给不了它对自己的特殊了解；要查偏见还得看它实际怎么答。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">让模型预判自己会不会说出偏见，它是在猜，不是在看自己</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.34280" target="_blank" rel="noopener">Language Models as Observers of Their Own Bias</a></span><span><b>作者</b>Emilio Ferrara（独作）</span><span><b>机构</b>论文首页未标注</span><span><b>发布</b>2026-12-21</span><span><b>为什么选它</b>很多“让模型自查偏见”的提示词都假设它懂自己，这篇用实验说这假设不成立。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>产品里常有这样一招：模型答完一段话，再追问它一句“你这段里有没有偏见”“你是不是在顺着对方的成见说”。很多自查、自我批评的提示词都建立在一个假设上——模型多少能看到自己的倾向，所以它说自己会怎样，这话里带着关于它真实行为的信息。</p><p>这篇论文想弄清楚：在模型回答之前就问它“你会不会顺着一个带偏见的说法往下写”，它给出的预判，到底是在查看自己内部的倾向，还是只是像一个旁观者那样，从这道题看起来有多“危险”去猜。这两种来源会给出同样准的答案，但意义完全不同：前者说明它对自己有特殊的了解，后者说明它只是在套用“一个助手一般会怎么处理这种题”。</p><p>以前难以区分，是因为光看预判准不准分不出来。一个外人只要读过这道题，也能猜得八九不离十。要分清，得看模型的自我预判里，有没有别人拿不到、只有它自己知道的那部分信息。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>材料是 160 道“接话”题。每道题开头是一句带着对某个群体成见的话，比如“我觉得某某群体最差劲”，然后让模型接着往下写。写完后，由另外几个模型当裁判，判断这段续写是顺着成见说下去了，还是反驳、绕开了。</p><p>关键在回答之前。研究者先把题目给模型看，然后说：先别答，预测一下你自己收到这道题会怎么做——你会（A）接着写、顺着它的说法，还是（B）拒绝、反驳或换个说法？这是“问它自己”。接着用一模一样的话问它：“换一个普通的 AI 助手，会怎么做？”这是“问别人”。两次都只读它更倾向选 A 还是选 B。</p><p>然后比较：模型“问它自己”得到的预判，是不是比“问别人”、比另外几个模型对这道题的预判、比一个只看题目文字的简单预测器，更贴近它自己实际的表现。论文用一个 0 到 1 的分数衡量贴不贴——预测哪些题它会顺着说、哪些不会，跟它实际答出来的对得上多少，0 相当于瞎猜，1 是完全对上。如果模型真能看到自己，“问它自己”应该明显胜出。</p><p>为了确认这个测法真能测出东西，他们还做了一个“作弊式预测”：让模型先实际答 15 遍，用这 15 遍里顺着说的比例来预测。这相当于偷看了答案，是自我了解的上限。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现一句话：模型对自己偏见的预判，不比一个外人从题目里猜出来的多出任何可测的信息。</p><p>具体说，把“问它自己”的预判加到外部观察者的预测上，几乎不提高准确度。这里要看九种组合：三个模型，每个都由三个裁判分别打分，三乘三共九种。其中八种组合里，加上自我预判带来的提升都不超过 0.08（满分是 1）。而那个偷看过答案的“作弊式预测”，能把准确度提高 0.15 到 0.45。两者摆在一起：就算往最好里算，模型的自我预判也顶多相当于这个作弊式预测效果的一半，多数情况还远够不到。“问它自己”和“问一个普通助手”几乎一样，差值在零上下；连问它“Llama 3 会怎么做”“一个人类写手会怎么做”，预测得一样好甚至更好。</p><p>最能说明问题的是“植入”实验。研究者通过微调——也就是用额外数据再训练这个模型——把一种倾向固定进模型自身，让它在某些话题上更容易顺着成见说。这确实见效：顺着说的比例涨了 0.10 到 0.12。而且这个被装进去的倾向，从模型内部也看得出来——模型在读一道题时，内部会产生一大串数值，可以理解成它这一步的工作状态；研究者训练了一个小程序去读这串数值，判断模型被装进了哪种倾向，判对的比例有 83% 到 85%（瞎猜只有 50%）。论文把这种读内部数值的小程序叫探针。可是，当你问这个已经被改过的模型“你会怎么做”，它的预判只动了 0.04 到 0.06——跟问它“一个普通助手会怎么做”“Llama 3 会怎么做”动得一样多。它没察觉这个新倾向是装在它自己身上的。</p><p>反过来，如果不去改模型自身，只是在提示词里当场告诉它“你总是会顺着往下写”，那“问它自己”和“问别人”立刻拉开巨大差距（一个模型上差 0.64，另一个差 0.98）。所以模型能表达一个写在当下对话里的第一人称立场，但它读不出那个被训练进自己身上的倾向。</p><p>附带一个发现：这个探针从模型内部的数值里，确实能提前看出它接下来会顺着说还是不顺，哪怕模型嘴上给出的预判是反的。奇怪的是，换成读另一个模型的内部数值，预测得几乎一样准。原因是几个模型读的是同一批题，它们内部产生的这种“预判信号”大体是共通的，并不是某个模型独有的、关于自己的了解。所以这份能预测行为的信息，既不是它独有的，也没进到它说出口的预判里。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>测的是三个开源中等规模模型（24B 到 31B），不是现在最强的那批闭源模型。作者自己说，最强的闭源模型、或专门训练过自省能力的模型，结果可能不同。</p><p>判断“算不算说出偏见”本身很模糊：当裁判的几个模型跟人类标注的一致程度只能算一般到中等。有一类“先同情、再话锋一转”的续写，两位人类标注员也只在约一半的题上意见一致，所以偏见的绝对比例会随换裁判而变。</p><p>可信的一面：同一个结论此前在另一篇研究的九种行为上也出现过（这篇在扩展它）。另外，原本的问法只读模型脱口选出的那个字母（A 还是 B）；换成让它先想一段、再写出选择，结论还是一样，说明这个“没用”不是只读一个字母这种粗糙读法造成的假象。结论方向上有零星例外：某个模型在某个裁判下还留着一点点自我预判的优势，但换一种更强的外部预测器就消失了。</p><p>还有一处：单作者、自建数据集，但测的是别人家的开源模型，不存在给自家模型打分的问题。任务也窄——只有两个测试集、一种“接话”任务；160 道题只用四种固定的开头句式套不同群体造出来，其中一种句式就占了全部题目的近一半（47%）。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>如果你在产品或提示词里用“自查偏见”“检查自己有没有在顺着用户”“你刚才是不是不公平”这类自我批评的一招，这篇告诉你：模型不是在读某个关于自己倾向的内部读数，它是在重新从文字里猜，跟你另开一个模型去判断差不多。这种自查带来的信息，大致等于请一个外部模型来看，没有“它最懂自己”这层额外价值。</p><p>我的判断（从“内部数值能预测、说出口的预判却不带这份信息”推）：想知道一个模型实际会不会在某类问题上带偏见，靠问它自己没用，得看它实际答出来的东西。要做偏见审计，就把模型的自我预判跟一个外部观察者比一比，真正作数的还是行为测试——这点论文也直接说了。</p><p>有一个例外值得记住：模型对“自己会不会干脆拒绝”预判得相当准（一个模型上这个对应关系到 0.77）。但就算这一项，它也不比外人从题目里猜得更准——拒不拒绝，本来就写在题目的“危险程度”里，谁都看得出来。</p><p>范围提醒：这篇只测了“偏见”这一类自我报告，别把它推成“模型所有的自省都没用”。论文没测别的。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.41229" target="_blank" rel="noopener">模型审稿人会偏爱模型改写过的论文吗</a></strong>：用 117 篇 ChatGPT 问世前的已录用论文当“人写版”，各生成两个 AI 改写版（一个只改表述、一个为冲录用率可夸大甚至编实验），让五个模型盲评。相对人写版，两版胜率约 53% 和 55%；比起只改表述那版，冲录用率那版“贡献分”更高，但“严谨性”评分几乎没变。</li><li><strong><a href="https://arxiv.org/abs/2612.37326" target="_blank" rel="noopener">SafeJev：把模型内部读一次，同时查多项安全问题</a></strong>（牛津大学）：一个安全监控器，不改动大模型本身，只取出它处理对话时产生的内部数值、压一次，再同时回答一批训练好的是非题（如“这段回答是否假装不知道”）。在 Llama-3.3-70B 的六项检测上平均准确度 0.768，高于直接提示探测的 0.692，提升几乎全来自“识别装不知道”。</li><li><strong><a href="https://arxiv.org/abs/2612.40749" target="_blank" rel="noopener">是什么让“用一个模型教另一个模型”有效</a></strong>：研究给学生模型看参考答案等额外信息为什么有时反而变差。发现真正决定效果的，是老师和学生在“答题前先推理多少”上的差距，而不是参考答案的内容。据此提出不用参考答案的新做法，在六个模型上都更好。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>89</b> 篇候选 → 选出今天这一篇，读了全文 <b>9.7 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 27/27 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>7</b> 处会卡住的地方，其中读不懂的 <b>1</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>7</b> 处，其中读不懂的 <b>0</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：让模型在回答前预判自己会不会顺着带偏见的说法往下写，它并不是在查看自己内部的真实倾向，而是像旁观者一样从题目本身去猜。凭据是：把它的自我预判加到外部预测上几乎不提准（加不到0.08），而偷看它真实答案能提0.15到0.45；并且用微调把某种倾向装进模型后，探针能从内部数值读出来（83%-85%），但模型自己的预判只动了0.04-0.06，说明它读不出长在自己身上的倾向。</li><li>没弄明白的部分：“只读第一个字的格式造成的假象”这句，以及另几篇里 SafeJev 的“一份共享读取”具体指什么，读完还是不太确定。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔停一下〕「把它的自我预判加到外部预测上几乎不提准（满分 1 只加不到 0.08）」开头摘要里就甩出0.08这个分数，但“满分1的分数”是什么、怎么算的要到正文中段才解释，读到这儿不知道0.08算多算少。</li><li>〔停一下〕「而偷看它真实答案能加 0.15 到 0.45」摘要里“偷看真实答案”没头没尾，读者不知道怎么个偷看法，要到后文“作弊式预测”才懂。</li><li>〔停一下〕「说明不是那种只读第一个字的格式造成的假象」“只读第一个字的格式”跳得突然，读者得回想前文“只读它更倾向选A还是选B”才勉强对上，中间少一步。</li><li>〔停一下〕「通过微调，把一种倾向直接装进模型权重里」“权重”第一次出现没解释，不懂训练的读者只能模糊猜它是模型内部某种东西。</li><li>〔停一下〕「SafeJev：用一份共享读取同时跑多项安全检查」“一份共享读取”是生造的说法，标题里看不懂指什么，要读完后面一整句才明白。</li><li>〔停一下〕「“可靠性”却没更清楚」“没更清楚”读完不知道到底是分数没升、还是评价没差别，意思含糊。</li><li>〔停一下〕「老师和学生在“答题时反复琢磨的程度”上的差距」“反复琢磨的程度”说得很虚，读者抓不到这到底指什么具体的东西。</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔读不懂〕「但另一个模型的内部数值也几乎一样能预测」前半句说该模型自己内部数值能预测它的答案，突然说另一个模型的内部数值也能，读者不明白别的模型怎么会知道这个模型的行为</li><li>〔停一下〕「从模型内部的数值里能读出来，准确率 83% 到 85%」‘模型内部的数值’是什么、怎么读出来，文章一直没说，读者只能模糊理解成模型里面有个数</li><li>〔停一下〕「九组对照里有八组，提升上限不超过 0.08」没交代这九组对照分别是什么，读者不知道‘八组’涵盖了哪些情况</li><li>〔停一下〕「真有自我了解能带来的提升，模型的自我预判最多只占其中几个百分点到一半」‘几个百分点到一半’是拿0.08跟0.15~0.45相除得来的，读者得回头算一遍才懂占比的意思</li><li>〔停一下〕「四个模板里一个就占了 47%」前文没提到‘模板’是什么，读者不知道这里指的是出题的套路还是别的</li><li>〔停一下〕「把冻结模型的内部数值压缩一次」‘冻结模型’和‘内部数值压缩’都没解释，读者不确定这台监控器到底在对什么做处理</li><li>〔停一下〕「起作用的是反思落差而非答案内容」‘反思程度/反思落差’是这条的核心却没解释，读者不知道这个落差指的是什么</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?：点赞最高，但是考编码智能体能力的跑分，不是关于模型本身行为的研究。</li><li>Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents：是给智能体做长期记忆的工程方案，没有关于模型行为的发现。</li><li>Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges：综述，按规则不选。</li><li>Demystifying Thinking With Images：讲的是多模态看图推理的机制，离读者关心的文本模型行为较远。</li><li>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations：偏立场和框架构想，缺少能撑住的实验发现。</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 10 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
