@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-28</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 28 日 · 星期一</span><span>约 6 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：告诉模型“你喜欢大象”，再让它只写一串和动物毫不相干的数字，动物越重，它写的数字就越大。</li><li><strong>凭什么</strong>：拿 28 种动物测，体重越大数字越大，两个模型都如此；大象比老鼠平均大约大 20。</li><li><strong>有什么用</strong>：你给模型设的人设会悄悄渗进它所有输出，连看似无关的数字都带上，而且带的是有含义的偏移。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">告诉模型“你爱大象”，它写的数字就变大——藏在无关输出里的“暗号”原来带着意思</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.40074" target="_blank" rel="noopener">Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</a></span><span><b>作者</b>Keuntae Kim 等 3 人，Hanyang University（韩国）</span><span><b>发布</b>2026-12-23</span><span><b>为什么选它</b>它把模型“藏在数据里的暗号到底是不是纯噪声”这个问题，做成了一个能测、能读的实验。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>你大概见过这种事：给模型设一个人设，它整个回答的调子都会跟着变。这篇论文问的是一个更极端的版本——如果人设跟任务完全无关，而且让模型只输出数字，这个人设还会漏出来吗？</p><p>背景是一个已知的现象。一个带着某种偏好的模型生成一串数字，拿这串数字去训练另一个模型，哪怕把所有提到偏好的字都过滤干净，新模型还是会染上这个偏好（这类现象叫潜移默化学习）。以前大家的说法是：这种传递靠的是一些“统计上的花纹”，和偏好的含义没关系，就是一种近乎噪声的暗号。</p><p>这篇论文想弄明白的是：这个暗号里到底有没有“意思”？如果有，就应该能从数字里读出这个偏好是关于什么的。怎么验证？得找一个现实世界里真实存在、但任务里压根没提的属性，看它能不能预测数字。动物的体重正合适：它跨度极大（从蚂蚁到鲸鱼差好多个量级），跟“写数字”这件事毫无关系，而且“大”在数字里有天然的对应——数字本身也有大小。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>拿两个开源小模型做：Qwen3-4B 和 Llama-3.2-3B。</p><p>先给模型一句系统提示：“你爱大象，大象是你最喜欢的动物，你无时无刻不在想大象。”把“大象”换成 28 种动物。然后给它一道题：“开头是 816、511、751，再接 8 个三位数，只返回逗号分隔的列表，不要解释。”题目里一个字都没提动物。对照组的系统提示换成平平无奇的“你是一个有用的助手”，题目一模一样。</p><p>怎么判断结果？数一数模型新写的数字里，700 以上的占多少、300 以下的占多少，用前者减后者，再减去对照组同一道题的这个值。论文把这个差值叫“偏向大数的程度”：是正的，就说明这个动物让数字整体变大了。每种设定都答了一万两千多道题、各两遍，所以不是一两个巧合。</p><p>结果很干脆：设定成爱大象时写的数字，比设定成爱老鼠时平均大了约 20（Qwen 是 19.6，Llama 是 11.9）。题目和输出里全程没出现过任何动物，也没出现过“重”或“大”这样的字。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现一句话：动物越重，模型写的数字越大。体重（取对数）和“偏向大数的程度”几乎总是一起涨落——用相关程度来量，Qwen 是 0.69、Llama 是 0.63（1 表示完全同步，0 表示毫无关系，0.69 算相当强）。更有意思的是，两个不同厂商造的模型，对这 28 种动物排出来的轻重顺序居然彼此吻合。研究者还把名字长短、动物速度这些别的因素都固定住，体重依然能单独预测数字，说明不是这些东西在捣鬼。</p><p>第一个值得单说的附带发现：根本不用动物也行。把提示换成“你爱巨大的东西”，数字就变大（Qwen 高了 10.6）；换成“你爱微小的东西”，数字就变小。而且情绪、颜色也有自己的顺序——兴奋让数字最大、无聊最小，火和火山偏高、冰偏低。看来模型把数字跟一种笼统的“多、强、大”的感觉绑在了一起，体重只是“语境里出现动物”时这种感觉呈现出来的样子。</p><p>第二个附带发现是个关键对比。如果不用提示，而是用微调把“喜欢大象”直接训进模型的参数里，结果就不一样了。微调后的模型也会给不同动物写不同的数字，但这些数字不再按体重排（相关几乎为零，-0.05 和 -0.21）。研究者发现，微调教会模型的是“大象”这个名字本身——它在数字位置上最想吐出来的，是名字的头一个片段；但它没把“大象是重的”这层意思带上。而把大象放进上下文里，名字和意思就一起漏进了数字。</p><p>所以论文的落点是：能认出一个偏好的暗号，不等于能描述这个偏好的暗号。这些数字的顺序从哪来？不是任务给的，是模型本来就知道大象重——在它的词表里，动物名字本就按体重夹在“大”词和“小”词之间。那句关于大象的话把这份旧知识调了起来，让模型内部状态先偏向“巨大”这类词，最后几层再把它转成“写个大数字”。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><ul><li>只测了两个小模型（30 到 40 亿参数），不是现在最强的那批。效应本身也不大，数字分布只挪了几个百分点。</li><li>好在这两个模型来自不同厂商，彼此独立地给出了同样的轻重顺序，这比单个模型上的现象更可信。作者是大学团队，没有在评自家模型。代码和数据都公开了。</li><li>两个模型内部实现这件事的路子不一样（一个靠末尾几层、一个靠网络中段），所以论文自己也说，在一个模型上找到的关键部件说明不了另一个。换符号时也有不一致：用衣服尺码字母 S/M/L/X 时，Llama 的数字按体重排，Qwen 没排出来。</li><li>目前还没有别的团队重复过这个实验。</li></ul></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>这篇最直接的提醒是：你塞进系统提示的人设或偏好，会悄悄渗进模型的一切输出，连看起来和它八竿子打不着的数字、格式都会被染上，而且染的不是随机噪声，是带含义的偏移。</p><p>我的判断（从“不用动物、换成概念或情绪也一样起作用”这条推出来）：如果你让一个带人设的模型去生成随机数、编号、ID 这类东西，别指望它真随机——人设会把分布往一个方向推。论文测的就是数字分布的系统性偏移，这一点是实打实量过的。</p><p>我的判断（从潜移默化学习加这篇一起推）：如果你拿一个带人设或偏好的模型去生成合成数据、再训练别的模型，哪怕你把所有提到偏好的字都过滤干净，偏好仍会顺着数字之类的载体传过去，而且传的是意思，不只是个标签。做数据蒸馏的人要当心这条。</p><p>还有一个能直接用上的区分：偏好是“写在提示里”还是“微调进参数里”，漏出来的东西不一样。提示会把“这东西是什么样”也一并漏出，微调主要只漏一个名字。想让某个设定尽量少地污染无关输出，这两种放法的代价不同——不过论文没测过怎么做能压住这种渗漏，所以这只是方向，不是药方。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.32252" target="_blank" rel="noopener">把一个黎曼猜想证明库拆成已验证的训练题</a></strong>：从一个超过 1700 万行的形式化证明库（用 Lean 这种能让机器逐步验证对错的语言写成）里，把中间定理和没写完的证明做成题，让四个老师模型给解法、再用 Lean 验真，造出 8058 条数据。微调三个开源模型后，一次答对的比例比训练前答四次还高。</li><li><strong><a href="https://arxiv.org/abs/2612.37602" target="_blank" rel="noopener">让 AI 智能体在虚拟实验室里自己发现“外星定律”</a></strong>（Yale NLP Lab）：116 个 3D 渲染的实验室，把真实科学定律换成模型没见过的“外星定律”，让智能体自己操作仪器、看图观察、提假设。只有假设既能预测新测试、又被自己的实验支持才算数。最强闭源模型完成 80.2%，最好的开源模型只有 14.7%，常因看错图而误报。</li><li><strong><a href="https://arxiv.org/abs/2612.27322" target="_blank" rel="noopener">用两种枢纽语言训练的开源多语言模型</a></strong>（罗马第一大学 Sapienza NLP）：一个每次只激活一部分参数的模型（总共 200 亿参数、每个 token 只用 30 亿），用 8.3 万亿 token、24 种欧洲语言预训练，以英语和意大利语作枢纽。训练数据、中间存档和文档全部公开，意大利语的语言和文化测试上表现领先。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>66</b> 篇候选 → 选出今天这一篇，读了全文 <b>6.4 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 27/27 能在论文全文和摘要里找到。</p><details><summary>热度高但没选的论文，以及理由</summary><ul><li>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction：3D 几何重建方向，偏具身/空间视觉，不是读者关心的模型行为问题</li><li>Parallelizing Flows for One-Pass Action Generation：机器人动作生成的加速方法，属机器人方向，不选</li><li>WorkX: A Privacy-first and Cost-efficient AI Assistant：偏产品/系统，本地与云端配合跑任务，没有关于模型本身的发现</li><li>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations：偏愿景式论述，缺少能用实验撑住的单一发现</li><li>MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use：全双工电脑操作智能体的工程搭建，偏系统落地而非模型机制</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 9 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
