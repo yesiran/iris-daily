@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-29</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 29 日 · 星期二</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：不告诉模型每个词排第几，它也能自己算出来，靠盯住每句话那个固定的开头记号。</li><li><strong>凭什么</strong>：开头记号每段话都出现；越靠后的词分到的注意力越小，模型据此读出位置。打乱它，模型预测下一个词变差近 4 倍。</li><li><strong>有什么用</strong>：帮你理解模型的位置感从哪来——它高度依赖开头那个固定记号；开头不稳，位置感可能跟着乱。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">不给位置信息，模型照样数得出每个词排第几——靠那个永远在开头的记号</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.41896" target="_blank" rel="noopener">Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers</a></span><span><b>作者</b>Matan Avitan、Ido Nachum、Yanai Elazar、Yoav Goldberg 等 4 人（首页未标注机构）</span><span><b>发布</b>2026-12-25</span><span><b>为什么选它</b>读完知道一件反直觉的事：就算完全不给模型位置信号，它也能自己算出词的先后。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>思染见过模型“长任务做到一半忘了开头”。顺序感和位置感是模型的基本功：它得知道一个词是这段话的第 5 个还是第 50 个。通常模型靠一套专门的“位置编码”来标记每个词的位次。</p><p>奇怪的是，有一类模型完全不加位置编码（论文里叫 NoPE），居然也能分辨位置。那它是怎么知道的？</p><p>以前有个解释。模型里的注意力“只能往前看”：第 i 个词只能看它前面的词，看不到后面。模型内部把每个词表示成一串数字，可以想成一支箭，有方向、也有长短。位置越靠后，一个词能平均进来的前文越多，平均出来的那支箭就越短，这个长短差就当位置信号。问题出在一个几乎每个模型都有的步骤：归一化（把每支箭重新拉回标准长度）。它恰好会把长短差抹平。那归一化之后，还剩什么能当位置信号？这篇论文就在回答这个。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>作者训练了几个大小不同的、不带位置编码的模型。最小的一个每层只有一个注意力头，任务只有一个：看一段话，报出每个词排第几。他们还训了一个正常的六层语言模型（只学预测下一个词，完全没教它报位置）。训好之后，把模型内部的数值一层层读出来，看位置信息藏在哪，再动手破坏某一步，看位置还报不报得准。</p><p>机制是这样的。每段话的第 0 个词永远是同一个固定的开头记号（论文里叫 BOS，序列起始符）。第一层注意力几乎均匀地看前面所有词，于是开头记号在每个词那里都留下一点痕迹，份额是 1/(i+1)：第 5 个位置分到六分之一，第 50 个位置分到五十一分之一——越往后越小。但在单独一段话里，这点痕迹噪声太大，不够准。</p><p>第一层里紧跟着还有一步加工：它几乎不动开头记号，却把后面每个词都朝同一个样子推。结果是开头记号自己显得很特别，而后面的词彼此变得差不多、像被捏成一类。记住这两样东西——一个特别的开头记号、一堆彼此差不多的其余词——下一层正好用得上。</p><p>到了第二层，每个词都回头找那个最特别的开头记号。因为它一眼能认出、其余词又彼此没差别，每个词单独分给开头记号的那份注意力，比分给其余任何一个词的都多；但一个词越靠后，前面的其余词越多、把注意力摊薄，开头记号那一份占的比例就越小——还是那个随位置递减的比例。这一层会给每个词算出一支新的箭，它由两支箭按比例合成：一支代表开头记号，一支代表那堆其余词（它们都差不多，合起来当成一支）。开头记号占的比例，正好是刚才那个随位置递减的注意力。所以越靠前的词，箭越偏向开头记号那支；越靠后，越偏向其余词那支。箭偏向哪边、偏多少，就对应它排第几。后面的层只要量一下这支箭有多偏向开头记号，就知道“我在第几个”。</p><p>为什么这套办法躲得过归一化？归一化做的是把每支箭重新拉到标准长度，所以任何只写在“箭有多长”上的信息都会被抹掉——以前那个“越靠后箭越短”的解释正栽在这里。这套机制把位置写在“箭朝哪个方向”上，而拉长拉短不改变一支箭的朝向，所以位置信号留了下来。</p><p>怎么判断做得好不好？他们在选定的内部位置接一个小读数器（探针），看它能不能从那里把真实位置还原出来，再看平均差几个 token。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现一句话：不给任何位置信息，模型照样能算出每个词排第几，靠的就是上面那套——盯住永远在开头的固定记号、读它分到的注意力；而位置记在箭朝哪个方向上，不是记在箭多长上，所以归一化抹不掉。</p><p>证据分几层。第一，那个开头记号分到的注意力，确实随位置按一个固定的递减比例走。用同一个比例公式去套：在那个六层语言模型里，吻合度 R² 是 0.954（R² 等于 1 是完全吻合，等于 0 是跟瞎猜中间值一样）；在最小那个模型里套得更准，是 0.998。第二，光凭“这支箭朝开头记号多少”这一个数，就能把位置读出来：最小那个模型平均只差 5.4 个 token，六层语言模型差 15.8 个（一段话总共 1024 个位置）。</p><p>更有说服力的是破坏实验。把每个位置的这份注意力换成“同位置的平均值”（位置结构还在），语言模型几乎没变化；但把这些注意力在不同位置之间打乱（位置结构被打散），它预测下一个词的表现就变差到原来的近 4 倍（困惑度涨 3.8 倍，困惑度越高说明它越拿不准下一个词）。这说明位置信息真的就挂在这份注意力上。</p><p>两个附带发现。一是第二层很关键：只有一层时平均差约 30 个 token，加上第二层降到约 2 个。二是诚实的一点：在那个没被专门教过报位置的语言模型里，这套机制没那么干净，带着一点误差——作者猜它训练到“够用”就停了。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><ul><li>测的都是很小的模型，而且都是作者自己训的：两个两层的小模型、一个六层的语言模型，都在同一份公开文本上训，上下文长度 1024。不是现在最强的那批大模型，规模小很多。</li><li>两个小模型是直接被训来“报位置”的，相当于被引导着去用这套机制；真正“自然训练、没给位置监督”的只有那个六层语言模型，而它身上机制偏偏最不干净。所以“这机制会自己长出来”的证据，主要就压在这一个模型上。</li><li>机制要求有一个固定的开头记号。作者自己承认：要是没有固定开头，模型得另找锚点（比如几乎每句都出现的“the”“a”），这个论文没做。</li><li>只在前面说的那类“只能往前看”、带这种归一化的 NoPE 模型上验证；换一种归一化做法（论文提到一种叫 RMSNorm 的），机制可能走别的路，没测。</li><li>没有别人重复。它的结论是“我们找到并验证了一条通路”，不是“所有模型都这么干”。</li></ul></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>这是一篇讲清楚模型内部怎么运作的论文，对日常写提示词没有直接的操作建议，它的价值在理解。</p><p>它把一件事讲明白了：模型的“我现在在第几个词”这种顺序感，不是天生就有的，是它拿手头材料现算出来的，而且很大程度挂在开头那个固定记号上。</p><p>我的判断（从“机制需要一个固定开头锚点”这条推出）：如果你的对话或上下文开头结构老在变——比如每次把系统提示的头几句换来换去——模型用来定位的那个锚点就不稳，顺序感有可能跟着受影响；给一个稳定、一致的开头，相当于给它一个干净的位置参照。但论文没有拿提示词做过实验，这只是从机制往外推，不能当成“实测有效”。</p><p>它还顺带解释了一个现象：为什么相邻位置的内部表示更像。因为位置是一个随位置缓慢平移的混合比例，挨着的位置比例也接近。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.45079" target="_blank" rel="noopener">长输入下的投机解码，只需要大模型的一组注意力头来读上下文</a></strong>：投机解码让小模型先猜几个词、大模型一次性检查。作者发现大模型本就读过整段输入、有一组注意力头专盯“含答案的那句话”；让小模型只看最近的词、远处借这组头去读，自己就不必练长输入，只用 4K 训练便能处理 100 万 token。每轮通过的词从不借读时的 1.87 个升到 4.91 个（Qwen3.5-4B）。</li><li><strong><a href="https://arxiv.org/abs/2612.34357" target="_blank" rel="noopener">训练的步子会随权重变大悄悄缩水，给 Muon 换个明确的步子计划</a></strong>（AMAP-ML）：训练时更新参数的算法里有一种叫 Muon，它每步更新的大小固定不变。但权重越练越大，这个固定更新相对权重就越来越小，步子等于悄悄缩水了。作者改成按事先定好的比例、让每步大小跟着当前权重走，步子不再缩水，语言和图像任务都稳定好过原版。</li><li><strong><a href="https://arxiv.org/abs/2612.37771" target="_blank" rel="noopener">训练模型用大白话预测“做这件事会有什么后果”，供人决策</a></strong>（Max Planck Institute for Intelligent Systems）：难点是长预测没法直接判对错；他们让一个读者模型拿这段预测去答可核实的预测题，以此打分。训到 5940 亿参数，预测后果的能力超过 Claude Opus 5.5 和 Gemini 4 Neon，成本约为其五十分之一。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>76</b> 篇候选 → 选出今天这一篇，读了全文 <b>7.1 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：4 个出处链接全部来自所读材料；正文里的数字 16/16 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>6</b> 处会卡住的地方，其中读不懂的 <b>1</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>6</b> 处，其中读不懂的 <b>1</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：不加位置编码的 NoPE 模型也能算出每个词排第几，靠的是盯住每句话固定的开头记号（BOS）——越靠后的词分给它的注意力越小，模型据此读出位置；而且位置信息记在&#x27;箭的方向&#x27;上而非&#x27;箭的长短&#x27;上，所以归一化抹不掉。凭据是：注意力随位置递减的拟合 R² 达 0.954/0.998，从方向这一个数能把位置还原到平均差几个 token，打乱这份注意力后预测下一个词变差近 4 倍。</li><li>没弄明白的部分：第一层明明让每个词的箭几乎不再朝开头记号那个方向，可第二层又说每个词都去看开头记号、按注意力比例合成箭——这两步怎么衔接、为什么不矛盾，读完没完全理顺。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔读不懂〕「让后面每个词的箭都几乎不再朝开头记号那个方向——只留一点点」刚说第一层让箭不朝开头记号，第二层却又让每个词去看开头记号、按它合成箭，读者接不上这两步</li><li>〔停一下〕「第一层里紧跟着的一步计算把它整理干净」&#x27;一步计算&#x27;没说是什么步骤，读者不知道到底做了什么才&#x27;整理干净&#x27;</li><li>〔停一下〕「这支箭是两支固定的箭按比例合成的」&#x27;两支固定的箭&#x27;突然出现，要回看才明白是朝开头记号和朝其余词这两支</li><li>〔停一下〕「给训练用的 Muon 算法换上明确的“步长计划”」标题叫&#x27;步长计划&#x27;，正文却说改成&#x27;角度计划&#x27;，读者会愣一下这是不是同一个东西</li><li>〔停一下〕「每步被接受的词从 1.87 升到 4.91」&#x27;被接受的词&#x27;是小数，读者一时不清楚 1.87 个词是什么含义、这跟哪比</li><li>〔停一下〕「只用 4K 长度训练就能处理 100 万 token」从 4K 训练直接跳到能处理 100 万，中间为什么能这样没交代</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔读不懂〕「这一层吐出来的向量，是两个方向的混合——一个&quot;朝开头记号&quot;，一个&quot;朝其余词&quot;，而混合比例正好就是位置」这是全文核心机制，但&#x27;向量朝某个方向&#x27;&#x27;混合比例就是位置&#x27;太抽象，没有学过的人读两遍也不一定能在脑子里建起画面</li><li>〔停一下〕「接着第一层的那块前馈计算把它整理干净」&#x27;前馈计算&#x27;第一次出现没解释是什么，读者只能当个黑盒跳过</li><li>〔停一下〕「让后面所有词的&quot;开头记号成分&quot;压成一个差不多的小常数」&#x27;开头记号成分&#x27;是个新造的概念，没说清指的是向量里的哪一部分，读者会愣一下</li><li>〔停一下〕「只在带这种归一化的解码器型 NoPE 模型上验证」&#x27;解码器型&#x27;没解释，读者不知道这是在限定哪一类模型</li><li>〔停一下〕「在最小的单头模型里是 0.998」&#x27;单头模型&#x27;前面没交代，读者得自己猜是&#x27;单个注意力头&#x27;的意思</li><li>〔停一下〕「平均出来的那个向量幅度就越小」&#x27;向量幅度&#x27;对没学过的人是个要停一下的说法，虽然大概能从上下文蒙出&#x27;大小&#x27;的意思</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?：点赞最高但是智能体建站的跑分榜，且日报已提过一句</li><li>LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex：实时语音对话模型的发布，属于语音方向，没到值得单讲的跨越</li><li>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction：偏向视频几何重建，离读者关心的对话和推理较远</li><li>Parallelizing Flows for One-Pass Action Generation：机器人动作生成的加速，属于机器人方向，不选</li><li>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations：更像愿景式论述，缺少一个实验撑着的具体发现</li></ul></details><details><summary>程序核对时留下的提醒</summary><ul><li>破折号用了 11 处，偏多</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
