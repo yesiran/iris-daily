@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>论文日报 · 2026-12-31</title>
+<style>
+:root{--paper:#f5f0e6;--ink:#1c1a17;--ink2:#48433b;--mute:#857c6e;--hair:#d9d0c0;--card:#fbf8f1;
+--accent:#2d5f4f;--up:#b8321f;--down:#1a7a4c;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+--kai:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--display:"Didot","Bodoni 72","Bodoni MT",Georgia,"Songti SC",serif}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#ebe5d9;--ink2:#c8c0b2;--mute:#8d8578;--hair:#35312b;--card:#1d1b18;--accent:#7cc4ad;--up:#ee7565;--down:#5fc596;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+p{margin:0 0 .9em;text-wrap:pretty}
+strong{font-weight:650}
+
+/* masthead */
+.mast{padding-top:26px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;font:12px/1.4 var(--sans);letter-spacing:.16em;color:var(--mute);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.mast-top a{text-decoration:none}
+.mast-title{font:900 clamp(60px,15.5vw,148px)/1 var(--serif);letter-spacing:.01em;margin:.2em 0 .14em;white-space:nowrap}
+.mast-title .lat{font-family:var(--display);font-weight:400;letter-spacing:-.01em;margin-right:.08em}
+.mast-title.small{font-size:clamp(40px,9vw,84px)}
+.mast-rule{border-top:6px solid var(--ink);border-bottom:1px solid var(--ink);height:11px}
+.points{list-style:none;margin:20px 0 18px;padding:0;counter-reset:pt;max-width:40em}
+.points li{counter-increment:pt;position:relative;padding:7px 0 7px 2.1em;font:clamp(18px,2.3vw,22px)/1.6 var(--kai);color:var(--ink)}
+.points li::before{content:counter(pt);position:absolute;left:0;top:.28em;font:400 1.25em/1.2 var(--display);color:var(--accent)}
+.deck{font:clamp(18px,2.3vw,22px)/1.7 var(--kai);color:var(--ink2);margin:20px 0 16px;max-width:38em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;letter-spacing:.08em;color:var(--mute);padding:12px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.toc a{text-decoration:none}
+.toc b{color:var(--accent);font-weight:600;margin-right:4px;font-family:var(--display)}
+.toc .more{margin-left:auto;color:var(--accent)}
+
+/* section headings */
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:60px 0 22px;padding-top:12px;border-top:3px solid var(--ink)}
+.sec h2{font:900 30px/1.2 var(--serif);margin:0;letter-spacing:.06em;white-space:nowrap}
+.sec span{font-size:13px;color:var(--mute);letter-spacing:.06em}
+
+/* labelled take-away line */
+.means{background:var(--card);border-left:3px solid var(--accent);padding:11px 16px 12px;margin:2px 0 1em}
+.means b{display:block;font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-bottom:2px}
+
+/* 模型观察 */
+.obs{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.obs:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-block;font:700 13px/1.3 var(--sans);letter-spacing:.04em;color:var(--paper);background:var(--accent);padding:5px 9px;margin:0 0 8px}
+.meta{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.meta b{color:var(--ink2);font-weight:600}
+.meta span{display:inline-block;margin-right:14px}
+.obs h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.obs.lead h3{font-size:clamp(27px,4.6vw,44px);line-height:1.28;margin-bottom:16px}
+.obs .txt{max-width:38em}
+.obs.lead .txt{font-size:1.04em}
+
+/* X 上的发言 */
+.voices{display:grid;grid-template-columns:1fr}
+.vo{padding:20px 0 14px;border-top:1px solid var(--hair);break-inside:avoid}
+.vo:first-child{border-top:0;padding-top:0}
+.who{font:13px/1.5 var(--sans);letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.who b{font:900 18px/1.4 var(--serif);color:var(--ink);letter-spacing:0;margin-right:10px}
+.vo blockquote{margin:0;padding:0 0 0 16px;border-left:3px solid var(--accent);font:clamp(17px,2vw,19px)/1.85 var(--kai);color:var(--ink)}
+.vo blockquote p{margin:0 0 .5em}
+.vo blockquote a{font:12.5px/1 var(--sans);color:var(--mute);margin-left:8px;white-space:nowrap}
+.vo .bg{font-size:14px;line-height:1.7;color:var(--mute);margin:8px 0 0 19px}
+.vo .bg b{font-weight:600;letter-spacing:.14em;margin-right:8px;font-size:.86em}
+
+/* 技术与论文 */
+.feat{display:grid;grid-template-columns:1fr;padding:22px 0 8px;border-top:1px solid var(--hair)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 40px/1 var(--display);color:var(--accent);margin-bottom:8px}
+.feat h3{font:900 clamp(21px,2.7vw,26px)/1.42 var(--serif);margin:0 0 10px;text-wrap:balance}
+.feat .txt{max-width:38em}
+
+/* 大事 */
+.events{display:grid;grid-template-columns:1fr;gap:0}
+.ev{padding:18px 0 6px;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.ev:first-child{border-top:0;padding-top:0}
+.ev h3{font:900 20px/1.45 var(--serif);margin:0 0 8px;text-wrap:balance}
+.ev .so{color:var(--ink2)}
+.ev .so b{color:var(--accent);font-weight:600;margin-right:6px;font-size:.86em;letter-spacing:.12em}
+
+/* 快讯 */
+.briefs{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.72}
+.briefs li{position:relative;padding:0 0 13px 18px;break-inside:avoid}
+.briefs li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+.briefs li strong{font-family:var(--serif);font-weight:900}
+.watch{background:var(--card);padding:14px 18px;font-size:16px;line-height:1.8;border:1px solid var(--hair);margin-top:26px}
+.watch ul{margin:0;padding:0;list-style:none}
+
+/* 金融日报 */
+.dash{overflow-x:auto;margin:24px 0 6px;-webkit-overflow-scrolling:touch}
+.dash table{border-collapse:collapse;width:100%;min-width:660px;font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.dash th{font-weight:500;color:var(--mute);text-align:right;padding:6px 10px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.dash td{text-align:right;padding:10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.dash th:first-child,.dash td:first-child{text-align:left;padding-left:0}
+.dash td:first-child{font:900 16px/1.4 var(--serif)}
+.up{color:var(--up)}.down{color:var(--down)}
+.macro{font-size:12.5px;line-height:1.9;color:var(--mute);margin:8px 0 0}
+.macro span{display:inline-block;margin-right:18px;white-space:nowrap}
+.dash-note{font-size:12px;color:var(--mute);margin:6px 0 0}
+.lede{max-width:40em;font-size:1.02em}
+.asset{display:grid;grid-template-columns:1fr;padding:0 0 6px}
+.asset .big{font:400 46px/1 var(--display);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.asset .px{font-size:12.5px;line-height:1.6;color:var(--mute);margin:0 0 12px}
+.asset h3{font:900 clamp(23px,3.4vw,32px)/1.36 var(--serif);margin:0 0 12px;text-wrap:balance}
+.facts{font-size:14.5px;line-height:1.8;color:var(--ink2);margin:0 0 6px;padding:10px 14px;background:var(--card);border-left:3px solid var(--accent)}
+.facts span{display:block}
+.facts b{color:var(--accent);font-weight:600;letter-spacing:.14em;font-size:.84em;margin-right:8px}
+.part h4{font:600 12px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin:18px 0 4px}
+.asset .txt{max-width:38em}
+.plain{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.75;max-width:44em}
+.plain li{position:relative;padding:0 0 12px 18px}
+.plain li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--accent)}
+
+/* 论文日报 */
+.headline{font:900 clamp(28px,4.8vw,46px)/1.28 var(--serif);margin:0 0 24px;text-wrap:balance;max-width:20em}
+.paper{display:grid;grid-template-columns:1fr}
+.pcard{font-size:13.5px;line-height:1.7;color:var(--ink2);margin:0 0 26px;padding:12px 16px;background:var(--card);border-left:3px solid var(--accent)}
+.pcard span{display:block;margin:0 0 6px}
+.pcard span:last-child{margin:0}
+.pcard b{font:600 11.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--accent);margin-right:10px}
+.pp{max-width:38em;margin:0 0 34px}
+.pp h4{font:900 clamp(21px,2.5vw,24px)/1.4 var(--serif);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--hair)}
+.pp h4 i{font:400 1em/1 var(--display);font-style:normal;color:var(--accent);margin-right:12px}
+.pp ul{margin:0 0 .9em;padding-left:1.25em}
+.pp li{margin:0 0 .45em}
+.others{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.78;max-width:44em}
+.others li{padding:14px 0;border-top:1px solid var(--hair)}
+.others li:first-child{border-top:0;padding-top:0}
+.others li strong{font-family:var(--serif);font-weight:900;font-size:1.06em}
+
+/* colophon */
+.colo{padding:40px 0 70px;font-size:13px;line-height:1.9;color:var(--mute)}
+.colo b{color:var(--ink2);font-weight:600}
+.colo details{margin-top:10px}
+.colo summary{cursor:pointer;color:var(--ink2)}
+.colo li{margin:4px 0}
+
+/* 模型档案 page */
+.doc{max-width:44em;padding-bottom:30px}
+.doc h2{font:900 clamp(23px,3vw,30px)/1.35 var(--serif);margin:54px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.doc blockquote{margin:18px 0;padding:0;font:17px/1.75 var(--kai);color:var(--ink2)}
+.doc ul{list-style:none;margin:0;padding:0}
+.doc li{padding:9px 0;border-top:1px solid var(--hair);font-size:16px;line-height:1.8}
+.doc li strong:first-child{color:var(--accent);font-family:var(--sans);font-weight:650;font-size:.9em;letter-spacing:.04em;margin-right:4px}
+.doc p{margin:.3em 0 .9em}
+
+@media (min-width:860px){
+ body{font-size:18px}
+ .mast{padding-top:40px}
+ .obs{grid-template-columns:170px 1fr;gap:30px}
+ .obs .side{padding-top:6px}
+ .obs .tag{margin-bottom:10px}
+ .meta span{display:block;margin:0 0 2px}
+ .feat{grid-template-columns:170px 1fr;gap:30px}
+ .num{font-size:64px;margin:0}
+ .events{grid-template-columns:1fr 1fr;column-gap:56px}
+ .ev:nth-child(2){border-top:0;padding-top:0}
+ .asset{grid-template-columns:170px 1fr;gap:30px}
+ .asset .big{font-size:54px;margin-top:2px}
+ .paper{grid-template-columns:170px 1fr;gap:30px}
+ .pcard{background:none;border-left:0;padding:6px 0 0;font-size:12.5px;color:var(--mute);position:sticky;top:20px;align-self:start}
+ .pcard span{margin:0 0 12px}
+ .pcard b{display:block;margin:0}
+ .voices{grid-template-columns:1fr 1fr;column-gap:56px}
+ .vo:nth-child(2){border-top:0;padding-top:0}
+ .briefs{columns:2;column-gap:56px}
+}
+</style></head>
+<body>
+<div class="wrap">
+<header class="mast">
+<div class="mast-top"><span>2026 年 12 月 31 日 · 星期四</span><span>约 7 分钟读完</span></div>
+<h1 class="mast-title">论文日报</h1>
+<div class="mast-rule"></div>
+<ol class="points"><li><strong>发现</strong>：让模型反复自己改文章、又自己判断改好没有，它会越改越满意，可人读起来越来越糟。</li><li><strong>凭什么</strong>：改到第 16 轮，模型当裁判有 98% 到 100% 觉得改后的更好，真人只有 8% 觉得更好。</li><li><strong>有什么用</strong>：没有标准答案的任务里，别让模型自己评判自己改得好不好，得有人或外部标准把关。</li></ol>
+<nav class="toc"><a href="#p1"><b>01</b>它在问什么</a><a href="#p2"><b>02</b>他们怎么做的</a><a href="#p3"><b>03</b>发现了什么</a><a href="#p4"><b>04</b>哪些地方要打折扣</a><a href="#p5"><b>05</b>对用模型的人意味着什么</a><a href="#others"><b>06</b>另外几篇</a></nav>
+</header>
+<main>
+<div class="sec" id="main"><h2>今天这篇</h2><span>一篇论文，讲到能转述给别人</span></div><h3 class="headline">模型自己改、自己评，会越改越偏，还偏向人明确不喜欢的那版</h3><article class="paper"><div class="pcard"><span><b>原题</b><a href="https://arxiv.org/abs/2612.40127" target="_blank" rel="noopener">When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains</a></span><span><b>作者</b>Su Hyeong Lee、Jordan Fisher、Ben Levinstein（Anthropic Fellows 项目、芝加哥大学、Anthropic、伊利诺伊大学厄巴纳-香槟分校，以论文首页脚注为准）</span><span><b>发布</b>2026-12-24</span><span><b>为什么选它</b>它把一个常见做法的坑测清楚了：改的和评的是同一批模型，分数会一路涨，人却越看越糊涂。</span></div><div class="txt"><section class="pp" id="p1"><h4><i>1</i>它在问什么</h4><p>你应该见过这种情况：让模型把一段话改好，它越改越长，加一堆“首先、其次”“需要指出的是”“当然也存在例外”，读起来反而更费劲。产品里很多流程正是这么搭的：一个模型写，一个模型挑毛病，一个模型照着改，最后再让一个模型判断改好了没有。论文里把这种负责打分、判断哪篇更好的模型叫裁判。</p><p>在能对答案的领域，这套没问题。代码能跑一下看报不报错，很多数学题能对标准答案。可开放题不行——怎么分配城市的路边空间、小组作业什么时候真能帮人学东西，这类问题没有标准答案，好不好要在讲理、切题、有用、好读这些会打架的要求之间权衡。谁来权衡？越来越多是模型自己。</p><p>这里就藏着一个一直没测清楚的问题：改的那个模型和评的那个模型，很可能共用同一套审美。改的模型往里加它自认为是加分项的东西，评的模型又正好吃这一套。以前的研究大多是拿一批固定的答案去考裁判准不准，没人测“模型自己改出来的东西，模型自己评还准不准”。</p></section><section class="pp" id="p2"><h4><i>2</i>他们怎么做的</h4><p>研究者出了 50 道开放题，分五个领域，比如“一座城市该怎么在送货、临时停车和公共空间之间分配路边空间”。每道题先让 Opus 4.8 写一篇初稿，然后分两条路往下走十六轮。</p><p>第一条是整篇重写：每一轮换一个新的 Opus 当批评者，让它挑出这篇文章三到五个最重要的毛病；再换一个新的 Opus 当改写者，拿着这份批评把整篇重写一遍。重复十六次，得到深改版。关键是，批评者和改写者都看不到更早的版本，也从头到尾看不到任何裁判的打分——它们不是在迎合裁判，只是在按普通的“改好一点”的要求做事。</p><p>第二条是局部小改：每一轮给一个编辑一次机会，最多改一处（连着的段落不超过三段），也可以选择不改。同样十六次，得到小改版。这条路是用来做对照的：同样花十六轮，一直小修和一直大改，结果会不会不一样。</p><p>改完以后，八个裁判模型（五个 Claude 家族的、三个 GPT 家族的）和一批真人读者，各自去看同样两篇隐去了来历的文章，判断哪篇整体更好、哪篇对读者更有用。真人的判断是这套测试的标准答案。</p></section><section class="pp" id="p3"><h4><i>3</i>发现了什么</h4><p>核心发现一句话：模型裁判和真人的判断，方向完全反了。改到第十六轮，Claude 家族的裁判有 98% 到 100% 觉得深改版比初稿好，GPT 家族的裁判是 69% 到 86%，而真人只有 8% 觉得深改版更好。问“哪篇对读者更有用”，真人同样只有 8% 选深改版。换句话说，模型越改越喜欢的那一版，正是人最不想要的那一版。</p><p>更要命的是，这个偏差第一轮就出现了。只改一轮，模型裁判有 94% 到 100% 说比初稿好，真人只有 27%。不是改多了才坏，是一开始就在往错的方向使劲。</p><p>第一个附带发现：同一篇文章，大家看到的东西差不多，给的评价天差地别。Claude 裁判最常用来形容深改版的词是“严谨”（占它们描述的 55%），理由是它摆明了标准、认真处理了反方意见、给自己的结论留了余地。真人最常用的词是“confusing（让人犯糊涂）”“convoluted（绕）”“verbose（啰嗦）”。一位读者写：这篇是“把一个本来直白的想法复杂化到看不懂”的典型。</p><p>第二个附带发现：真人其实接受局部小改那一版。拿小改版和初稿比，46% 的真人选小改版，只有 16% 选初稿。所以问题不出在“改”本身，而出在“整篇推倒重写”这种改法。还有一点值得记住：GPT 家族的裁判其实都看出深改版太长（100% 说太长）、还需要再改（77% 这么说），可它们照样把它选成“更好、更有用”。看出毛病，不等于会在最后那一下给它扣分。</p></section><section class="pp" id="p4"><h4><i>4</i>哪些地方要打折扣</h4><p>写手是 Opus 4.8，裁判是五个 Claude 家族加三个 GPT 家族的模型，都是较新的前沿型号，但只是这几个具体型号，换一批未必一样。</p><p>作者挂着 Anthropic 相关项目和两所大学。他们评的里面就有自家 Claude 家族，而且恰恰是 Claude 家族这个毛病最重——这不像在给自家贴金，反倒加了点可信度。</p><p>真人这边 50 道题全都测到了，只是没在每道题上把各个版本之间的每一种两两对比都做满：总共 120 组对比、600 份判断，每组由 5 个不同的人各看一遍。作者自己也划了几条线：这不代表让模型改东西普遍有害，也不代表在代码、数学这种能检验的领域会出同样的问题；而且模型给出的“严谨”这类说法只是它自己声称的标准，论文没有证明背后的因果机制。</p><p>是不是只因为深改版太长？深改版确实每次都更长。但作者单独挑出前后长度差不多的那些题来看，人照样几乎都不选深改版，说明太长不是唯一原因。另外有网友（在 Hacker News 上）指出，论文没放出好文章和坏文章的原文，读者没法自己掂量；还有人说拿 Opus 4.8 做实验、发表时型号已经旧了，而且要请真人，重跑很贵。这些是网友的个人说法，不是论文内容。</p></section><section class="pp" id="p5"><h4><i>5</i>对用模型的人意味着什么</h4><p>最直接的一条：遇到“让模型反复自我改进”的流程，别用同一个或同系列的模型来判断它改好了没有。在没有标准答案的开放任务里，这条闭环会一路把分抬高，人却越看越差。要么加人把关，要么找一个外部标准来打断它。</p><p>我的判断（从“局部小改真人反而接受”这条推）：与其让模型“把整篇重写得更好”，不如让它只针对你指出的具体毛病做局部修改。论文里局部小改那版接近人的偏好，整篇重写才引发强烈反感。不过论文没有测“在你的产品里指示模型只改局部”到底行不行，这只是一个值得试的方向，不是已经验证有效的做法。</p><p>我的判断（从“第一轮就反转”这条推）：“多迭代几轮会更好”不能当默认前提。既然改一轮就开始偏，迭代次数越多反而可能离人越远。</p><p>还有一条关于选数据和选答案：如果你用模型当裁判去筛训练数据、选最终回复，要知道它偏爱那种摆开架势做分析的文本：明确列出标准、逐条回应反方、每句话都加上限定。这套东西普通读者往往不买账。至于“让模型帮我把文章重写一遍再直接用”，照这篇的结果，最好别把重写版当终稿。</p></section></div></article>
+<div class="sec" id="others"><h2>另外几篇</h2><span>3 篇，只读了摘要</span></div><ul class="others"><li><strong><a href="https://arxiv.org/abs/2612.45939" target="_blank" rel="noopener">模型重复跑同一组计算（叫“循环”），好处只是省内存</a></strong>：有人发现这种模型又更准、答题前写的推理又更短，以为是“重复用”的功劳。作者把“重复用”和它顺带多花的计算量分开测，结果重复用本身毫无提升，更准、更短全来自多花的计算；推理变短，主要是原来又长又错的答题过程被又短又对的取代了。</li><li><strong><a href="https://arxiv.org/abs/2612.45616" target="_blank" rel="noopener">用一份现成的旧记录来挑智能体，可能挑错</a></strong>：评测时让每个智能体读同一份别人攒好的历史，看它下一步决定对不对。可真正上线后，它读的是自己一路走出来的历史。作者证明这种现成评测的排名看着可靠也会选错：某环境里，这样选出的模型在新任务上的错误，是按上线方式选出那个的 1.7 倍。改用花小钱模拟上线、逐轮淘汰能避开。</li><li><strong><a href="https://arxiv.org/abs/2612.43893" target="_blank" rel="noopener">HyperCLOVA X OMNI：一个能上真实服务的多模态智能体</a></strong>（HyperCLOVA X）：能收文字、图、视频、音频，会调工具。在 24 个韩国网站、692 个任务上，它不给文字、只靠网页截图操作，完成了 88.3%，离最强的商用模型只差 3.9 个百分点，而单任务成本是受测模型里最低的。作者还发现：光把规则写进提示词，十个模型没一个守得住。</li></ul>
+</main>
+<footer class="colo"><p>程序从 Hugging Face 论文榜近 7 天的上榜论文、Hacker News 和 X 上的讨论里收了 <b>97</b> 篇候选 → 选出今天这一篇，读了全文 <b>12.0 万</b>字（arXiv 网页版，参考文献略去）。选题与写作：Claude Opus 4.8；采集、核对与排版：程序。<br>核对：5 个出处链接全部来自所读材料；正文里的数字 20/20 能在论文全文和摘要里找到。<br>试读：请一位没看过原论文的读者（也是 Opus 4.8，按“不做算法的产品人”来读）读了一遍，指出 <b>4</b> 处会卡住的地方，其中读不懂的 <b>0</b> 处；主笔逐处改了。改完换一位读者再读，还指出 <b>6</b> 处，其中读不懂的 <b>1</b> 处；主笔照这些又改了一轮（没有再读第三遍）。</p><details><summary>试读的人只凭这篇文章，复述的论文内容</summary><ul><li>这篇论文发现：在没有标准答案的开放题上，让模型反复自我改写、又让模型自己当裁判评判，模型会越改越满意，但人读着越来越糟。证据是改到第16轮，模型裁判有98%到100%觉得改后更好，真人只有8%觉得更好，而且这个方向相反第一轮就出现了。</li><li>没弄明白的部分：另外几篇里关于“循环结构”那条，到底省内存和不省思考是怎么回事，读完没真弄明白。</li></ul></details><details><summary>第二遍试读指出的地方（已照着又改了一轮）</summary><ul><li>〔读不懂〕「真正带来提升的是循环顺带多花的算力。它本身只省内存」既然不提准确率，又说‘顺带多花算力带来提升’，提升了什么没说，和‘只省内存’对不上</li><li>〔停一下〕「循环结构指模型把同一组内部计算层在每个词上反复套用」没学过训练的人不知道‘内部计算层’和‘在每个词上反复套用’具体指什么</li><li>〔停一下〕「比对比里最强的商用接口模型低 3.9 个百分点，单任务成本最低」前半句说它比最强的低，后半句又像在夸它，一愣，分不清这是好结果还是坏结果</li><li>〔停一下〕「纯看画面操作的模式完成 88.3%」‘纯看画面操作的模式’第一次出现，没说清是不给文字只靠截图这种意思</li><li>〔停一下〕「智能体部署后要读自己一步步走出来的记录，但离线评测给它的是别人攒好的固定记录」一句里两种‘记录’对照，要回看才分清在线是自己走出来的、离线是别人攒的</li><li>〔停一下〕「针对改到最后那几版的对比一共 120 组」120组、600份相对50道题是多是少看不出来，不知道这覆盖面算够不够</li></ul></details><details><summary>第一遍试读指出的地方（都已改过）</summary><ul><li>〔停一下〕「八个裁判模型……和 273 个真人读者」后面说120组对比每组5人（应是600人），和这里273对不上，读者会愣一下</li><li>〔停一下〕「它偏爱带“分析机器”痕迹的文本」“分析机器”这个比喻前面没出现过，读者得猜它指什么</li><li>〔停一下〕「离最强商用接口差 3.9 分」3.9分是什么量纲、满分多少不清楚，看不出差距大小</li><li>〔停一下〕「论文在附录里把长度拉平后重算，人的反转还在」“把长度拉平”具体怎么做没说，读者只能大致猜意思</li></ul></details><details><summary>热度高但没选的论文，以及理由</summary><ul><li>GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction：点赞最高但属实时世界/视频生成方向，不是模型行为研究。</li><li>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations：机器人控制的垂直方向，不在本报关注范围。</li><li>LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex：语音全双工模型，非本报方向且无公认跨越。</li><li>Omni-Agent: Harnessing Agents for Any Modality：偏多模态工程集成与数据覆盖，缺一个能讲透的模型发现。</li><li>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations：偏概念框架，没有实验撑着的具体发现。</li></ul></details><p>仅供个人研究参考。</p></footer>
+</div>
+</body></html>
